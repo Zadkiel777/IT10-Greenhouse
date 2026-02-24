@@ -1,0 +1,2218 @@
+[ +482 ms] Artifact Instance of 'MaterialFonts' is not required, skipping update.
+[   +1 ms] Artifact Instance of 'GradleWrapper' is not required, skipping update.
+[        ] Artifact Instance of 'AndroidGenSnapshotArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterWebSdk' is not required, skipping update.
+[   +1 ms] Artifact Instance of 'LegacyCanvasKitRemover' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterSdk' is not required, skipping update.
+[        ] Artifact Instance of 'WindowsEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IosUsbArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FontSubsetArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'PubDependencies' is not required, skipping update.
+[   +1 ms] executing: [C:\flutter\flutter/] git -c log.showSignature=false log HEAD -n 1 --pretty=format:%ad --date=iso
+[ +140 ms] Exit code 0 from: git -c log.showSignature=false log HEAD -n 1 --pretty=format:%ad --date=iso
+[        ] 2026-01-13 13:47:42 -0800
+[  +54 ms] Artifact Instance of 'AndroidGenSnapshotArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterWebSdk' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterEngineStamp' is not required, skipping update.
+[        ] Artifact Instance of 'LegacyCanvasKitRemover' is not required, skipping update.
+[   +5 ms] Artifact Instance of 'WindowsEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[ +128 ms] executing: C:\Users\Acer\AppData\Local\Android\Sdk\platform-tools\adb.exe devices -l
+[ +107 ms] List of devices attached
+           ceb997d0               device product:amethyst_global model:24115RA8EG device:amethyst transport_id:2
+[   +7 ms] C:\Users\Acer\AppData\Local\Android\Sdk\platform-tools\adb.exe -s ceb997d0 shell getprop
+[ +176 ms] Artifact Instance of 'AndroidInternalBuildArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'IOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterWebSdk' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterEngineStamp' is not required, skipping update.
+[        ] Artifact Instance of 'LegacyCanvasKitRemover' is not required, skipping update.
+[   +1 ms] Artifact Instance of 'WindowsEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxEngineArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'LinuxFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'MacOSFuchsiaSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerSDKArtifacts' is not required, skipping update.
+[        ] Artifact Instance of 'FlutterRunnerDebugSymbols' is not required, skipping update.
+[ +171 ms] Skipping pub get: version match.
+[ +123 ms] Found plugin permission_handler at C:\Users\Acer\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler-11.4.0\
+[   +8 ms] Found plugin permission_handler_windows at C:\Users\Acer\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler_windows-0.2.1\
+[  +12 ms] Found plugin permission_handler_html at C:\Users\Acer\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler_html-0.1.3+5\
+[   +8 ms] Found plugin permission_handler_apple at C:\Users\Acer\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler_apple-9.4.7\
+[   +3 ms] Found plugin permission_handler_android at C:\Users\Acer\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler_android-12.1.0\
+[   +6 ms] Found plugin flutter_bluetooth_serial at C:\Users\Acer\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_bluetooth_serial-0.4.0\
+[ +112 ms] Found plugin permission_handler at C:\Users\Acer\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler-11.4.0\
+[   +2 ms] Found plugin permission_handler_windows at C:\Users\Acer\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler_windows-0.2.1\
+[   +6 ms] Found plugin permission_handler_html at C:\Users\Acer\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler_html-0.1.3+5\
+[   +6 ms] Found plugin permission_handler_apple at C:\Users\Acer\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler_apple-9.4.7\
+[   +3 ms] Found plugin permission_handler_android at C:\Users\Acer\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler_android-12.1.0\
+[   +3 ms] Found plugin flutter_bluetooth_serial at C:\Users\Acer\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_bluetooth_serial-0.4.0\
+[  +24 ms] Skipping generating web_plugin_registrant.dart because it is up-to-date.
+[  +66 ms] Found plugin permission_handler at C:\Users\Acer\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler-11.4.0\
+[   +2 ms] Found plugin permission_handler_windows at C:\Users\Acer\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler_windows-0.2.1\
+[   +5 ms] Found plugin permission_handler_html at C:\Users\Acer\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler_html-0.1.3+5\
+[   +6 ms] Found plugin permission_handler_apple at C:\Users\Acer\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler_apple-9.4.7\
+[   +2 ms] Found plugin permission_handler_android at C:\Users\Acer\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler_android-12.1.0\
+[   +3 ms] Found plugin flutter_bluetooth_serial at C:\Users\Acer\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_bluetooth_serial-0.4.0\
+[  +16 ms] Generating C:\flutter projects\greenhouse_monitor\android\app\src\main\java\io\flutter\plugins\GeneratedPluginRegistrant.java
+[   +2 ms] Skipping generating GeneratedPluginRegistrant.java because it is up-to-date.
+[   +7 ms] Skipping generating generated_plugin_registrant.h because it is up-to-date.
+[   +2 ms] Skipping generating generated_plugin_registrant.cc because it is up-to-date.
+[   +2 ms] Skipping generating generated_plugins.cmake because it is up-to-date.
+[   +6 ms] Skipping generating generated_plugin_registrant.h because it is up-to-date.
+[   +1 ms] Skipping generating generated_plugin_registrant.cc because it is up-to-date.
+[   +3 ms] Skipping generating generated_plugins.cmake because it is up-to-date.
+[   +3 ms] Skipping generating GeneratedPluginRegistrant.h because it is up-to-date.
+[   +2 ms] Skipping generating GeneratedPluginRegistrant.m because it is up-to-date.
+[   +2 ms] Skipping generating GeneratedPluginRegistrant.swift because it is up-to-date.
+[  +78 ms] ro.hardware = qcom
+[  +90 ms] Initializing file store
+[  +18 ms] Skipping target: gen_localizations
+[   +4 ms] gen_dart_plugin_registrant: Starting due to {InvalidatedReasonKind.inputChanged: The following inputs have updated contents: C:\flutter projects\greenhouse_monitor\.dart_tool\package_config.json}
+[ +106 ms] Found plugin permission_handler at C:\Users\Acer\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler-11.4.0\
+[   +2 ms] Found plugin permission_handler_windows at C:\Users\Acer\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler_windows-0.2.1\
+[   +8 ms] Found plugin permission_handler_html at C:\Users\Acer\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler_html-0.1.3+5\
+[   +5 ms] Found plugin permission_handler_apple at C:\Users\Acer\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler_apple-9.4.7\
+[   +3 ms] Found plugin permission_handler_android at C:\Users\Acer\AppData\Local\Pub\Cache\hosted\pub.dev\permission_handler_android-12.1.0\
+[   +2 ms] Found plugin flutter_bluetooth_serial at C:\Users\Acer\AppData\Local\Pub\Cache\hosted\pub.dev\flutter_bluetooth_serial-0.4.0\
+[   +9 ms] gen_dart_plugin_registrant: Complete
+[   +4 ms] Skipping target: _composite
+[   +3 ms] complete
+[   +7 ms] Launching lib\main.dart on 24115RA8EG in debug mode...
+[   +6 ms] C:\flutter\flutter\bin\cache\dart-sdk\bin\dartaotruntime.exe C:\flutter\flutter\bin\cache\dart-sdk\bin\snapshots\frontend_server_aot.dart.snapshot --sdk-root C:\flutter\flutter\bin\cache\artifacts\engine\common\flutter_patched_sdk/ --incremental --target=flutter --experimental-emit-debug-metadata -DFLUTTER_VERSION=3.38.7 -DFLUTTER_CHANNEL=stable -DFLUTTER_GIT_URL=https://github.com/flutter/flutter.git -DFLUTTER_FRAMEWORK_REVISION=3b62efc2a3 -DFLUTTER_ENGINE_REVISION=78fc3012e4 -DFLUTTER_DART_VERSION=3.10.7 --output-dill C:\Users\Acer\AppData\Local\Temp\flutter_tools.f152e118\flutter_tool.a8e8bbec\app.dill --packages C:\flutter projects\greenhouse_monitor\.dart_tool\package_config.json -Ddart.vm.profile=false -Ddart.vm.product=false --enable-asserts --track-widget-creation --filesystem-scheme org-dartlang-root --initialize-from-dill build\199e63d12aae48772fe1ad268adc4fc7.cache.dill.track.dill --verbosity=error --enable-experiment=alternative-invalidation-strategy
+[  +22 ms] executing: C:\Users\Acer\AppData\Local\Android\Sdk\platform-tools\adb.exe -s ceb997d0 shell -x logcat -v time -t 1
+[  +26 ms] <- compile package:greenhouse_monitor/main.dart
+[ +323 ms] --------- beginning of main
+           02-24 19:04:42.476 I/MiSensorServiceImpl( 2634): user found in check list, getPackageName  android.view.OrientationEventListener
+[  +21 ms] executing: C:\Users\Acer\AppData\Local\Android\Sdk\platform-tools\adb.exe version
+[  +86 ms] Android Debug Bridge version 1.0.41
+           Version 36.0.2-14143358
+           Installed as C:\Users\Acer\AppData\Local\Android\Sdk\platform-tools\adb.exe
+           Running on Windows 10.0.26200
+[   +2 ms] executing: C:\Users\Acer\AppData\Local\Android\Sdk\platform-tools\adb.exe start-server
+[ +100 ms] Building APK
+[  +19 ms] executing: C:\Program Files\Android\Android Studio\jbr\bin\java -version
+[ +292 ms] Exit code 0 from: C:\Program Files\Android\Android Studio\jbr\bin\java -version
+[        ] openjdk version "21.0.9" 2025-10-21
+           OpenJDK Runtime Environment (build 21.0.9+-14649483-b1163.86)
+           OpenJDK 64-Bit Server VM (build 21.0.9+-14649483-b1163.86, mixed mode)
+[  +17 ms] Top-level Gradle build file not found, skipping migration of task "clean".
+[   +5 ms] executing: C:\Program Files\Android\Android Studio\jbr\bin\java --version
+[ +252 ms] Exit code 0 from: C:\Program Files\Android\Android Studio\jbr\bin\java --version
+[        ] openjdk 21.0.9 2025-10-21
+           OpenJDK Runtime Environment (build 21.0.9+-14649483-b1163.86)
+           OpenJDK 64-Bit Server VM (build 21.0.9+-14649483-b1163.86, mixed mode)
+[   +3 ms] Version of Java is different than impacted version, no migration attempted.
+[  +23 ms] CMake project not found, skipping support Android 15 16k page size migration.
+[   +7 ms] Using gradle from C:\flutter projects\greenhouse_monitor\android\gradlew.bat.
+[  +20 ms] LocalFile: 'C:\flutter projects\greenhouse_monitor\android\build.gradle.kts' doesn't provide an AGP version. Checking settings.
+[   +1 ms] LocalFile: 'C:\flutter projects\greenhouse_monitor\android\settings.gradle.kts' provides AGP version: 8.11.1
+[   +8 ms] Running Gradle task 'assembleDebug'...
+[   +2 ms] executing: [C:\flutter projects\greenhouse_monitor\android/] C:\flutter projects\greenhouse_monitor\android\gradlew.bat --full-stacktrace --info -Pverbose=true -Ptarget-platform=android-arm64 -Ptarget=C:\flutter projects\greenhouse_monitor\lib\main.dart -Pbase-application-name=android.app.Application -Pdart-defines=RkxVVFRFUl9WRVJTSU9OPTMuMzguNw==,RkxVVFRFUl9DSEFOTkVMPXN0YWJsZQ==,RkxVVFRFUl9HSVRfVVJMPWh0dHBzOi8vZ2l0aHViLmNvbS9mbHV0dGVyL2ZsdXR0ZXIuZ2l0,RkxVVFRFUl9GUkFNRVdPUktfUkVWSVNJT049M2I2MmVmYzJhMw==,RkxVVFRFUl9FTkdJTkVfUkVWSVNJT049NzhmYzMwMTJlNA==,RkxVVFRFUl9EQVJUX1ZFUlNJT049My4xMC43 -Pdart-obfuscation=false -Ptrack-widget-creation=true -Ptree-shake-icons=false -Pfilesystem-scheme=org-dartlang-root assembleDebug
+[+2220 ms] Initialized native services in: C:\Users\Acer\.gradle\native
+[   +1 ms] Initialized jansi services in: C:\Users\Acer\.gradle\native
+[ +960 ms] Found daemon DaemonInfo{pid=173968, address=[b3264a2c-35c0-48a8-975a-0b6ba9f29f71 port:51545, addresses:[/127.0.0.1]], state=Idle, lastBusy=1771861942207, context=DefaultDaemonContext[uid=954c780d-43eb-4231-bfbf-684638d27e03,javaHome=C:\Users\Acer\AppData\Roaming\Code\User\globalStorage\pleiades.java-extension-pack-jdk\java\21,javaVersion=21,javaVendor=Eclipse Adoptium,daemonRegistryDir=C:\Users\Acer\.gradle\daemon,pid=173968,idleTimeout=10800000,priority=NORMAL,applyInstrumentationAgent=true,nativeServicesMode=ENABLED,daemonOpts=-XX:MaxMetaspaceSize=512m,-Xmx2G,-Dfile.encoding=UTF-8,-Duser.country,-Duser.language=en,-Duser.variant]} however its context does not match the desired criteria.
+[        ] JVM is incompatible.
+[   +1 ms] Wanted: DaemonRequestContext{jvmCriteria=C:\Program Files\Android\Android Studio\jbr (no JDK specified, using current Java home), daemonOpts=[-XX:MaxMetaspaceSize=4G, -XX:ReservedCodeCacheSize=512m, -XX:+HeapDumpOnOutOfMemoryError, -Xmx8G, -Dfile.encoding=UTF-8, -Duser.country=PH, -Duser.language=en, -Duser.variant], applyInstrumentationAgent=true, nativeServicesMode=ENABLED, priority=NORMAL}
+[        ] Actual: DefaultDaemonContext[uid=954c780d-43eb-4231-bfbf-684638d27e03,javaHome=C:\Users\Acer\AppData\Roaming\Code\User\globalStorage\pleiades.java-extension-pack-jdk\java\21,javaVersion=21,javaVendor=Eclipse Adoptium,daemonRegistryDir=C:\Users\Acer\.gradle\daemon,pid=173968,idleTimeout=10800000,priority=NORMAL,applyInstrumentationAgent=true,nativeServicesMode=ENABLED,daemonOpts=-XX:MaxMetaspaceSize=512m,-Xmx2G,-Dfile.encoding=UTF-8,-Duser.country,-Duser.language=en,-Duser.variant]
+[        ]   Looking for a different daemon...
+[        ] Found daemon DaemonInfo{pid=9412, address=[490dac17-d8af-4ad0-8b0e-97a82861860b port:65200, addresses:[/127.0.0.1]], state=Idle, lastBusy=1771862351483, context=DefaultDaemonContext[uid=87b2cc4e-41cd-4b4d-ab15-7881ff0cc42e,javaHome=C:\Users\Acer\AppData\Roaming\Code\User\globalStorage\pleiades.java-extension-pack-jdk\java\21,javaVersion=21,javaVendor=Eclipse Adoptium,daemonRegistryDir=C:\Users\Acer\.gradle\daemon,pid=9412,idleTimeout=10800000,priority=NORMAL,applyInstrumentationAgent=true,nativeServicesMode=ENABLED,daemonOpts=-XX:MaxMetaspaceSize=512m,-Xmx2G,-Dfile.encoding=UTF-8,-Duser.country=PH,-Duser.language=en,-Duser.variant]} however its context does not match the desired criteria.
+[        ] JVM is incompatible.
+[        ] Wanted: DaemonRequestContext{jvmCriteria=C:\Program Files\Android\Android Studio\jbr (no JDK specified, using current Java home), daemonOpts=[-XX:MaxMetaspaceSize=4G, -XX:ReservedCodeCacheSize=512m, -XX:+HeapDumpOnOutOfMemoryError, -Xmx8G, -Dfile.encoding=UTF-8, -Duser.country=PH, -Duser.language=en, -Duser.variant], applyInstrumentationAgent=true, nativeServicesMode=ENABLED, priority=NORMAL}
+[        ] Actual: DefaultDaemonContext[uid=87b2cc4e-41cd-4b4d-ab15-7881ff0cc42e,javaHome=C:\Users\Acer\AppData\Roaming\Code\User\globalStorage\pleiades.java-extension-pack-jdk\java\21,javaVersion=21,javaVendor=Eclipse Adoptium,daemonRegistryDir=C:\Users\Acer\.gradle\daemon,pid=9412,idleTimeout=10800000,priority=NORMAL,applyInstrumentationAgent=true,nativeServicesMode=ENABLED,daemonOpts=-XX:MaxMetaspaceSize=512m,-Xmx2G,-Dfile.encoding=UTF-8,-Duser.country=PH,-Duser.language=en,-Duser.variant]
+[        ]   Looking for a different daemon...
+[        ] Found daemon DaemonInfo{pid=13480, address=[c7e2b4b9-da21-48a2-864d-9ebca6e51fec port:57264, addresses:[/127.0.0.1]], state=Idle, lastBusy=1771893396197, context=DefaultDaemonContext[uid=d1079983-6022-4fb5-8f80-503685ab273e,javaHome=C:\Program Files\Android\Android Studio\jbr,javaVersion=21,javaVendor=JetBrains s.r.o.,daemonRegistryDir=C:\Users\Acer\.gradle\daemon,pid=13480,idleTimeout=10800000,priority=NORMAL,applyInstrumentationAgent=true,nativeServicesMode=ENABLED,daemonOpts=-XX:MaxMetaspaceSize=512m,-Xmx2G,-Dfile.encoding=UTF-8,-Duser.country=PH,-Duser.language=en,-Duser.variant]} however its context does not match the desired criteria.
+[        ] At least one daemon option is different.
+[        ] Wanted: DaemonRequestContext{jvmCriteria=C:\Program Files\Android\Android Studio\jbr (no JDK specified, using current Java home), daemonOpts=[-XX:MaxMetaspaceSize=4G, -XX:ReservedCodeCacheSize=512m, -XX:+HeapDumpOnOutOfMemoryError, -Xmx8G, -Dfile.encoding=UTF-8, -Duser.country=PH, -Duser.language=en, -Duser.variant], applyInstrumentationAgent=true, nativeServicesMode=ENABLED, priority=NORMAL}
+[        ] Actual: DefaultDaemonContext[uid=d1079983-6022-4fb5-8f80-503685ab273e,javaHome=C:\Program Files\Android\Android Studio\jbr,javaVersion=21,javaVendor=JetBrains s.r.o.,daemonRegistryDir=C:\Users\Acer\.gradle\daemon,pid=13480,idleTimeout=10800000,priority=NORMAL,applyInstrumentationAgent=true,nativeServicesMode=ENABLED,daemonOpts=-XX:MaxMetaspaceSize=512m,-Xmx2G,-Dfile.encoding=UTF-8,-Duser.country=PH,-Duser.language=en,-Duser.variant]
+[        ]   Looking for a different daemon...
+[        ] Found daemon DaemonInfo{pid=53264, address=[cae59db4-3c80-409c-96eb-5f9a9657b625 port:57268, addresses:[/127.0.0.1]], state=Idle, lastBusy=1771930990094, context=DefaultDaemonContext[uid=19a59f9d-6be1-43f1-881f-c0207134ef22,javaHome=C:\Users\Acer\AppData\Roaming\Code\User\globalStorage\pleiades.java-extension-pack-jdk\java\21,javaVersion=21,javaVendor=Eclipse Adoptium,daemonRegistryDir=C:\Users\Acer\.gradle\daemon,pid=53264,idleTimeout=10800000,priority=NORMAL,applyInstrumentationAgent=true,nativeServicesMode=ENABLED,daemonOpts=-XX:MaxMetaspaceSize=4G,-XX:ReservedCodeCacheSize=512m,-XX:+HeapDumpOnOutOfMemoryError,-Xmx8G,-Dfile.encoding=UTF-8,-Duser.country=PH,-Duser.language=en,-Duser.variant]} however its context does not match the desired criteria.
+[        ] JVM is incompatible.
+[        ] Wanted: DaemonRequestContext{jvmCriteria=C:\Program Files\Android\Android Studio\jbr (no JDK specified, using current Java home), daemonOpts=[-XX:MaxMetaspaceSize=4G, -XX:ReservedCodeCacheSize=512m, -XX:+HeapDumpOnOutOfMemoryError, -Xmx8G, -Dfile.encoding=UTF-8, -Duser.country=PH, -Duser.language=en, -Duser.variant], applyInstrumentationAgent=true, nativeServicesMode=ENABLED, priority=NORMAL}
+[        ] Actual: DefaultDaemonContext[uid=19a59f9d-6be1-43f1-881f-c0207134ef22,javaHome=C:\Users\Acer\AppData\Roaming\Code\User\globalStorage\pleiades.java-extension-pack-jdk\java\21,javaVersion=21,javaVendor=Eclipse Adoptium,daemonRegistryDir=C:\Users\Acer\.gradle\daemon,pid=53264,idleTimeout=10800000,priority=NORMAL,applyInstrumentationAgent=true,nativeServicesMode=ENABLED,daemonOpts=-XX:MaxMetaspaceSize=4G,-XX:ReservedCodeCacheSize=512m,-XX:+HeapDumpOnOutOfMemoryError,-Xmx8G,-Dfile.encoding=UTF-8,-Duser.country=PH,-Duser.language=en,-Duser.variant]
+[   +1 ms]   Looking for a different daemon...
+[ +279 ms] The client will now receive all logging from the daemon (pid: 53488). The daemon log file: C:\Users\Acer\.gradle\daemon\8.14\daemon-53488.out.log
+[        ] Starting 5th build in daemon [uptime: 4 mins 8.985 secs, performance: 99%, GC rate: 0.00/s, heap usage: 0% of 8 GiB, non-heap usage: 3% of 4 GiB]
+[ +308 ms] Using 12 worker leases.
+[ +200 ms] Invalidating in-memory cache of C:\flutter projects\greenhouse_monitor\android\.gradle\8.14\fileHashes\fileHashes.bin
+[        ] Invalidating in-memory cache of C:\flutter projects\greenhouse_monitor\android\.gradle\8.14\fileHashes\resourceHashesCache.bin
+[  +95 ms] Now considering [C:\flutter projects\greenhouse_monitor\android, C:\flutter\flutter\packages\flutter_tools\gradle] as hierarchies to watch
+[        ] Watching the file system is configured to be enabled if available
+[  +92 ms] File system watching is active
+[        ] Starting Build
+[ +309 ms] Now considering [C:\flutter\flutter\packages\flutter_tools\gradle, C:\flutter projects\greenhouse_monitor\android] as hierarchies to watch
+[        ] Invalidating in-memory cache of C:\flutter\flutter\packages\flutter_tools\gradle\.gradle\buildOutputCleanup\outputFiles.bin
+[ +995 ms] > Configure project :gradle
+[        ] Evaluating project ':gradle' using build file 'C:\flutter\flutter\packages\flutter_tools\gradle\build.gradle.kts'.
+[        ] Resolved plugin [id: 'org.gradle.java-gradle-plugin']
+[        ] Resolved plugin [id: 'org.gradle.groovy']
+[        ] Resolved plugin [id: 'org.gradle.kotlin.kotlin-dsl', version: '5.2.0']
+[        ] Resolved plugin [id: 'org.jetbrains.kotlin.jvm', version: '1.9.20']
+[        ] Invalidating in-memory cache of C:\Users\Acer\.gradle\caches\journal-1\file-access.bin
+[        ] Invalidating in-memory cache of C:\Users\Acer\.gradle\caches\8.14\fileHashes\fileHashes.bin
+[        ] Invalidating in-memory cache of C:\Users\Acer\.gradle\caches\8.14\fileHashes\resourceHashesCache.bin
+[        ] Using Kotlin Gradle Plugin gradle85 variant
+[        ] kotlin scripting plugin: created the scripting discovery configuration: kotlinScriptDef
+[        ] kotlin scripting plugin: created the scripting discovery configuration: testKotlinScriptDef
+[        ] file or directory 'C:\flutter\flutter\packages\flutter_tools\gradle\src\main\java', not found
+[ +104 ms] Resolved plugin [id: 'dev.flutter.flutter-plugin-loader', version: '1.0.0']
+[        ] Resolved plugin [id: 'com.android.application', version: '8.11.1', apply: false]
+[        ] Resolved plugin [id: 'org.jetbrains.kotlin.android', version: '2.2.20', apply: false]
+[ +181 ms] Resolve mutations for :gradle:checkKotlinGradlePluginConfigurationErrors (Thread[#498,Execution worker,5,main]) started.
+[        ] :gradle:checkKotlinGradlePluginConfigurationErrors (Thread[#497,included builds,5,main]) started.
+[        ] Invalidating in-memory cache of C:\flutter\flutter\packages\flutter_tools\gradle\.gradle\8.14\executionHistory\executionHistory.bin
+[        ] > Task :gradle:checkKotlinGradlePluginConfigurationErrors SKIPPED
+[        ] Skipping task ':gradle:checkKotlinGradlePluginConfigurationErrors' as task onlyIf 'errorDiagnostics are present' is false.
+[   +1 ms] Resolve mutations for :gradle:compileKotlin (Thread[#497,included builds,5,main]) started.
+[        ] :gradle:compileKotlin (Thread[#497,included builds,5,main]) started.
+[ +307 ms] > Task :gradle:compileKotlin UP-TO-DATE
+[        ] Caching disabled for task ':gradle:compileKotlin' because:
+[        ]   Build cache is disabled
+[        ] Skipping task ':gradle:compileKotlin' as it is up-to-date.
+[        ] Resolve mutations for :gradle:compileJava (Thread[#497,included builds,5,main]) started.
+[        ] :gradle:compileJava (Thread[#497,included builds,5,main]) started.
+[        ] > Task :gradle:compileJava NO-SOURCE
+[        ] Skipping task ':gradle:compileJava' as it has no source files and no previous output files.
+[        ] Resolve mutations for :gradle:compileGroovy (Thread[#497,included builds,5,main]) started.
+[        ] :gradle:compileGroovy (Thread[#497,included builds,5,main]) started.
+[        ] > Task :gradle:compileGroovy NO-SOURCE
+[        ] Skipping task ':gradle:compileGroovy' as it has no source files and no previous output files.
+[        ] Resolve mutations for :gradle:pluginDescriptors (Thread[#497,included builds,5,main]) started.
+[        ] :gradle:pluginDescriptors (Thread[#503,Execution worker Thread 6,5,main]) started.
+[        ] > Task :gradle:pluginDescriptors UP-TO-DATE
+[        ] Caching disabled for task ':gradle:pluginDescriptors' because:
+[        ]   Build cache is disabled
+[        ]   Not worth caching
+[        ] Skipping task ':gradle:pluginDescriptors' as it is up-to-date.
+[        ] Resolve mutations for :gradle:processResources (Thread[#503,Execution worker Thread 6,5,main]) started.
+[  +86 ms] :gradle:processResources (Thread[#503,Execution worker Thread 6,5,main]) started.
+[   +1 ms] > Task :gradle:processResources UP-TO-DATE
+[   +1 ms] Caching disabled for task ':gradle:processResources' because:
+[        ]   Build cache is disabled
+[        ]   Not worth caching
+[        ] Skipping task ':gradle:processResources' as it is up-to-date.
+[        ] Resolve mutations for :gradle:classes (Thread[#503,Execution worker Thread 6,5,main]) started.
+[        ] :gradle:classes (Thread[#503,Execution worker Thread 6,5,main]) started.
+[        ] > Task :gradle:classes UP-TO-DATE
+[        ] Skipping task ':gradle:classes' as it has no actions.
+[        ] Resolve mutations for :gradle:jar (Thread[#503,Execution worker Thread 6,5,main]) started.
+[        ] :gradle:jar (Thread[#503,Execution worker Thread 6,5,main]) started.
+[        ] > Task :gradle:jar UP-TO-DATE
+[        ] Caching disabled for task ':gradle:jar' because:
+[        ]   Build cache is disabled
+[        ]   Not worth caching
+[        ] Skipping task ':gradle:jar' as it is up-to-date.
+[ +595 ms] Settings evaluated using settings file 'C:\flutter projects\greenhouse_monitor\android\settings.gradle.kts'.
+[        ] Projects loaded. Root project using build file 'C:\flutter projects\greenhouse_monitor\android\build.gradle.kts'.
+[        ] Included projects: [root project 'android', project ':app', project ':flutter_bluetooth_serial', project ':permission_handler_android']
+[+1993 ms] > Configure project :
+[        ] Evaluating root project 'android' using build file 'C:\flutter projects\greenhouse_monitor\android\build.gradle.kts'.
+[+1198 ms] > Configure project :app
+[        ] Evaluating project ':app' using build file 'C:\flutter projects\greenhouse_monitor\android\app\build.gradle.kts'.
+[        ] Resolved plugin [id: 'com.android.application']
+[        ] Resolved plugin [id: 'kotlin-android']
+[        ] Resolved plugin [id: 'dev.flutter.flutter-gradle-plugin']
+[        ] Using default execution profile
+[        ] Build 03c6ccde-c2a2-4bc9-b01b-3cc9967ad88f is started
+[        ] Using Kotlin Gradle Plugin gradle813 variant
+[        ] Caching disabled for Kotlin DSL script compilation (Project/TopLevel/stage2) because:
+[        ]   Build cache is disabled
+[        ] w: file:///C:/flutter%20projects/greenhouse_monitor/android/app/build.gradle.kts:19:9: 'jvmTarget: String' is deprecated. Please migrate to the compilerOptions DSL. More details are here: https://kotl.in/u1r8ln
+flutter : [   +1 ms] e: fi
+le:///C:/flutter%20project
+s/greenhouse_monitor/andro
+id/app/build.gradle.kts:27
+:23: Unexpected tokens 
+(use ';' to separate 
+expressions on the same 
+line)
+At line:1 char:1
++ flutter run -d 
+24115RA8EG -v > 
+build_log.txt 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo        
+      : NotSpecified: ([  
+     +1 ms] e: f... the   
+  same line):String) [    
+], RemoteException
+    + FullyQualifiedError 
+   Id : NativeCommandErr  
+  or
+ 
+[   +5 ms] e: file:///C:/f
+lutter%20projects/greenhou
+se_monitor/android/app/bui
+ld.gradle.kts:27:9: 
+Function invocation 
+'minSdkVersion(...)' 
+expected
+[        ] e: file:///C:/f
+lutter%20projects/greenhou
+se_monitor/android/app/bui
+ld.gradle.kts:27:9: None 
+of the following 
+functions can be called 
+with the arguments 
+supplied: 
+[        ] public 
+abstract fun minSdkVersion
+(minSdkVersion: Int): 
+Unit defined in com.androi
+d.build.api.dsl.Applicatio
+nDefaultConfig
+[        ] public 
+abstract fun minSdkVersion
+(minSdkVersion: String?): 
+Unit defined in com.androi
+d.build.api.dsl.Applicatio
+nDefaultConfig
+[ +187 ms] Build 03c6ccde-c2a2-4bc9-b01b-3cc9967ad88f is closed
+[        ] FAILURE: Build 
+failed with an exception.
+[   +1 ms] * Where:
+[        ] Build file 
+'C:\flutter projects\green
+house_monitor\android\app\
+build.gradle.kts' line: 19
+[        ] * What went 
+wrong:
+[        ] Script 
+compilation errors:
+[        ]   Line 19:     
+    jvmTarget = JavaVersio
+n.VERSION_17.toString()
+[        ]                
+    ^ 'jvmTarget: String' 
+is deprecated. Please 
+migrate to the 
+compilerOptions DSL. More 
+details are here: 
+https://kotl.in/u1r8ln
+[        ]   Line 27:     
+    minSdkVersion 21
+[        ]                
+                  ^ 
+Unexpected tokens (use 
+';' to separate 
+expressions on the same 
+line)
+[        ]   Line 27:     
+    minSdkVersion 21
+[        ]                
+    ^ Function invocation 
+'minSdkVersion(...)' 
+expected
+[        ]   Line 27:     
+    minSdkVersion 21
+[        ]                
+    ^ None of the 
+following functions can 
+be called with the 
+arguments supplied: 
+[        ]                
+        public abstract 
+fun minSdkVersion(minSdkVe
+rsion: Int): Unit defined 
+in com.android.build.api.d
+sl.ApplicationDefaultConfi
+g
+[        ]                
+        public abstract 
+fun minSdkVersion(minSdkVe
+rsion: String?): Unit 
+defined in com.android.bui
+ld.api.dsl.ApplicationDefa
+ultConfig
+[        ] 4 errors
+[        ] * Try:
+[        ] > Run with 
+--debug option to get 
+more log output.
+[        ] > Run with 
+--scan to get full 
+insights.
+[        ] > Get more 
+help at 
+https://help.gradle.org.
+[        ] * Exception is:
+[        ] ScriptCompilati
+onException(scriptCompilat
+ionErrors=[ScriptCompilati
+onError(message=Unexpected
+ tokens (use ';' to 
+separate expressions on 
+the same line), location=C
+:\Users\Acer\.gradle\.tmp\
+gradle-kotlin-dsl-89128844
+42641505840.tmp\build.grad
+le.kts (27:23)), ScriptCom
+pilationError(message='jvm
+Target: String' is 
+deprecated. Please 
+migrate to the 
+compilerOptions DSL. More 
+details are here: 
+https://kotl.in/u1r8ln, lo
+cation=C:\Users\Acer\.grad
+le\.tmp\gradle-kotlin-dsl-
+8912884442641505840.tmp\bu
+ild.gradle.kts (19:9)), Sc
+riptCompilationError(messa
+ge=Function invocation 
+'minSdkVersion(...)' 
+expected, location=C:\User
+s\Acer\.gradle\.tmp\gradle
+-kotlin-dsl-89128844426415
+05840.tmp\build.gradle.kts
+ (27:9)), ScriptCompilatio
+nError(message=None of 
+the following functions 
+can be called with the 
+arguments supplied: 
+[        ] public 
+abstract fun minSdkVersion
+(minSdkVersion: Int): 
+Unit defined in com.androi
+d.build.api.dsl.Applicatio
+nDefaultConfig
+[        ] public 
+abstract fun minSdkVersion
+(minSdkVersion: String?): 
+Unit defined in com.androi
+d.build.api.dsl.Applicatio
+nDefaultConfig, location=C
+:\Users\Acer\.gradle\.tmp\
+gradle-kotlin-dsl-89128844
+42641505840.tmp\build.grad
+le.kts (27:9))])
+[        ] 	at org.gradle.
+kotlin.dsl.support.KotlinC
+ompilerKt.reportToMessageC
+ollectorAndThrowOnErrors(K
+otlinCompiler.kt:277)
+[        ] 	at org.gradle.
+kotlin.dsl.support.KotlinC
+ompilerKt.compileKotlinScr
+iptModuleTo(KotlinCompiler
+.kt:246)
+[        ] 	at org.gradle.
+kotlin.dsl.support.KotlinC
+ompilerKt.compileKotlinScr
+iptToDirectory(KotlinCompi
+ler.kt:198)
+[        ] 	at org.gradle.
+kotlin.dsl.execution.Resid
+ualProgramCompiler$compile
+Script$1.invoke(ResidualPr
+ogramCompiler.kt:713)
+[        ] 	at org.gradle.
+kotlin.dsl.execution.Resid
+ualProgramCompiler$compile
+Script$1.invoke(ResidualPr
+ogramCompiler.kt:712)
+[   +1 ms] 	at org.gradle.
+kotlin.dsl.provider.Standa
+rdKotlinScriptEvaluator$In
+terpreterHost$runCompileBu
+ildOperation$1.call(Kotlin
+ScriptEvaluator.kt:209)
+[   +1 ms] 	at org.gradle.
+kotlin.dsl.provider.Standa
+rdKotlinScriptEvaluator$In
+terpreterHost$runCompileBu
+ildOperation$1.call(Kotlin
+ScriptEvaluator.kt:206)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner$Call
+ableBuildOperationWorker.e
+xecute(DefaultBuildOperati
+onRunner.java:210)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner$Call
+ableBuildOperationWorker.e
+xecute(DefaultBuildOperati
+onRunner.java:205)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner$2.ex
+ecute(DefaultBuildOperatio
+nRunner.java:67)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner$2.ex
+ecute(DefaultBuildOperatio
+nRunner.java:60)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner.exec
+ute(DefaultBuildOperationR
+unner.java:167)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner.exec
+ute(DefaultBuildOperationR
+unner.java:60)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner.call
+(DefaultBuildOperationRunn
+er.java:54)
+[        ] 	at org.gradle.
+kotlin.dsl.provider.Standa
+rdKotlinScriptEvaluator$In
+terpreterHost.runCompileBu
+ildOperation(KotlinScriptE
+valuator.kt:206)
+[        ] 	at org.gradle.
+kotlin.dsl.execution.Inter
+preter$ProgramHost$compile
+SecondStageOf$cacheDir$1$1
+$1$1$1.invoke(Interpreter.
+kt:492)
+[        ] 	at org.gradle.
+kotlin.dsl.execution.Inter
+preter$ProgramHost$compile
+SecondStageOf$cacheDir$1$1
+$1$1$1.invoke(Interpreter.
+kt:492)
+[        ] 	at org.gradle.
+kotlin.dsl.execution.Resid
+ualProgramCompiler.compile
+Script-C5AE47M(ResidualPro
+gramCompiler.kt:712)
+[        ] 	at org.gradle.
+kotlin.dsl.execution.Resid
+ualProgramCompiler.compile
+Script-C5AE47M$default(Res
+idualProgramCompiler.kt:70
+5)
+[        ] 	at org.gradle.
+kotlin.dsl.execution.Resid
+ualProgramCompiler.emitSta
+ge2ProgramFor(ResidualProg
+ramCompiler.kt:364)
+[        ] 	at org.gradle.
+kotlin.dsl.execution.Inter
+preter$ProgramHost$compile
+SecondStageOf$cacheDir$1.i
+nvoke(Interpreter.kt:493)
+[        ] 	at org.gradle.
+kotlin.dsl.execution.Inter
+preter$ProgramHost$compile
+SecondStageOf$cacheDir$1.i
+nvoke(Interpreter.kt:469)
+[        ] 	at org.gradle.
+kotlin.dsl.provider.Standa
+rdKotlinScriptEvaluator$Ko
+tlinScriptCompilationAndIn
+strumentation.compile(Kotl
+inScriptEvaluator.kt:440)
+[        ] 	at org.gradle.
+internal.scripts.BuildScri
+ptCompilationAndInstrument
+ation.execute(BuildScriptC
+ompilationAndInstrumentati
+on.java:136)
+[        ] 	at org.gradle.
+internal.execution.steps.E
+xecuteStep.executeInternal
+(ExecuteStep.java:105)
+[        ] 	at org.gradle.
+internal.execution.steps.E
+xecuteStep.access$000(Exec
+uteStep.java:44)
+[        ] 	at org.gradle.
+internal.execution.steps.E
+xecuteStep$1.call(ExecuteS
+tep.java:59)
+[        ] 	at org.gradle.
+internal.execution.steps.E
+xecuteStep$1.call(ExecuteS
+tep.java:56)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner$Call
+ableBuildOperationWorker.e
+xecute(DefaultBuildOperati
+onRunner.java:210)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner$Call
+ableBuildOperationWorker.e
+xecute(DefaultBuildOperati
+onRunner.java:205)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner$2.ex
+ecute(DefaultBuildOperatio
+nRunner.java:67)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner$2.ex
+ecute(DefaultBuildOperatio
+nRunner.java:60)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner.exec
+ute(DefaultBuildOperationR
+unner.java:167)
+[   +1 ms] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner.exec
+ute(DefaultBuildOperationR
+unner.java:60)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner.call
+(DefaultBuildOperationRunn
+er.java:54)
+[        ] 	at org.gradle.
+internal.execution.steps.E
+xecuteStep.execute(Execute
+Step.java:56)
+[        ] 	at org.gradle.
+internal.execution.steps.E
+xecuteStep.execute(Execute
+Step.java:44)
+[        ] 	at org.gradle.
+internal.execution.steps.C
+ancelExecutionStep.execute
+(CancelExecutionStep.java:
+42)
+[        ] 	at org.gradle.
+internal.execution.steps.T
+imeoutStep.executeWithoutT
+imeout(TimeoutStep.java:75
+)
+[        ] 	at org.gradle.
+internal.execution.steps.T
+imeoutStep.execute(Timeout
+Step.java:55)
+[        ] 	at org.gradle.
+internal.execution.steps.P
+reCreateOutputParentsStep.
+execute(PreCreateOutputPar
+entsStep.java:50)
+[        ] 	at org.gradle.
+internal.execution.steps.P
+reCreateOutputParentsStep.
+execute(PreCreateOutputPar
+entsStep.java:28)
+[        ] 	at org.gradle.
+internal.execution.steps.B
+roadcastChangingOutputsSte
+p.execute(BroadcastChangin
+gOutputsStep.java:61)
+[        ] 	at org.gradle.
+internal.execution.steps.B
+roadcastChangingOutputsSte
+p.execute(BroadcastChangin
+gOutputsStep.java:26)
+[        ] 	at org.gradle.
+internal.execution.steps.N
+oInputChangesStep.execute(
+NoInputChangesStep.java:30
+)
+[        ] 	at org.gradle.
+internal.execution.steps.N
+oInputChangesStep.execute(
+NoInputChangesStep.java:21
+)
+[        ] 	at org.gradle.
+internal.execution.steps.C
+aptureOutputsAfterExecutio
+nStep.execute(CaptureOutpu
+tsAfterExecutionStep.java:
+69)
+[        ] 	at org.gradle.
+internal.execution.steps.C
+aptureOutputsAfterExecutio
+nStep.execute(CaptureOutpu
+tsAfterExecutionStep.java:
+46)
+[   +1 ms] 	at org.gradle.
+internal.execution.steps.B
+uildCacheStep.executeWitho
+utCache(BuildCacheStep.jav
+a:189)
+[        ] 	at org.gradle.
+internal.execution.steps.B
+uildCacheStep.lambda$execu
+te$1(BuildCacheStep.java:7
+5)
+[        ] 	at org.gradle.
+internal.Either$Right.fold
+(Either.java:175)
+[        ] 	at org.gradle.
+internal.execution.caching
+.CachingState.fold(Caching
+State.java:62)
+[        ] 	at org.gradle.
+internal.execution.steps.B
+uildCacheStep.execute(Buil
+dCacheStep.java:73)
+[        ] 	at org.gradle.
+internal.execution.steps.B
+uildCacheStep.execute(Buil
+dCacheStep.java:48)
+[        ] 	at org.gradle.
+internal.execution.steps.N
+everUpToDateStep.execute(N
+everUpToDateStep.java:34)
+[        ] 	at org.gradle.
+internal.execution.steps.N
+everUpToDateStep.execute(N
+everUpToDateStep.java:22)
+[        ] 	at org.gradle.
+internal.execution.steps.l
+egacy.MarkSnapshottingInpu
+tsFinishedStep.execute(Mar
+kSnapshottingInputsFinishe
+dStep.java:37)
+[        ] 	at org.gradle.
+internal.execution.steps.l
+egacy.MarkSnapshottingInpu
+tsFinishedStep.execute(Mar
+kSnapshottingInputsFinishe
+dStep.java:27)
+[        ] 	at org.gradle.
+internal.execution.steps.R
+esolveNonIncrementalCachin
+gStateStep.executeDelegate
+(ResolveNonIncrementalCach
+ingStateStep.java:50)
+[        ] 	at org.gradle.
+internal.execution.steps.A
+bstractResolveCachingState
+Step.execute(AbstractResol
+veCachingStateStep.java:71
+)
+[        ] 	at org.gradle.
+internal.execution.steps.A
+bstractResolveCachingState
+Step.execute(AbstractResol
+veCachingStateStep.java:39
+)
+[        ] 	at org.gradle.
+internal.execution.steps.V
+alidateStep.execute(Valida
+teStep.java:107)
+[        ] 	at org.gradle.
+internal.execution.steps.V
+alidateStep.execute(Valida
+teStep.java:56)
+[        ] 	at org.gradle.
+internal.execution.steps.A
+bstractCaptureStateBeforeE
+xecutionStep.execute(Abstr
+actCaptureStateBeforeExecu
+tionStep.java:64)
+[   +1 ms] 	at org.gradle.
+internal.execution.steps.A
+bstractCaptureStateBeforeE
+xecutionStep.execute(Abstr
+actCaptureStateBeforeExecu
+tionStep.java:43)
+[        ] 	at org.gradle.
+internal.execution.steps.l
+egacy.MarkSnapshottingInpu
+tsStartedStep.execute(Mark
+SnapshottingInputsStartedS
+tep.java:38)
+[        ] 	at org.gradle.
+internal.execution.steps.A
+ssignImmutableWorkspaceSte
+p.lambda$executeInTemporar
+yWorkspace$3(AssignImmutab
+leWorkspaceStep.java:209)
+[        ] 	at org.gradle.
+internal.execution.workspa
+ce.impl.CacheBasedImmutabl
+eWorkspaceProvider$1.withT
+emporaryWorkspace(CacheBas
+edImmutableWorkspaceProvid
+er.java:116)
+[        ] 	at org.gradle.
+internal.execution.steps.A
+ssignImmutableWorkspaceSte
+p.executeInTemporaryWorksp
+ace(AssignImmutableWorkspa
+ceStep.java:199)
+[        ] 	at org.gradle.
+internal.execution.steps.A
+ssignImmutableWorkspaceSte
+p.lambda$execute$0(AssignI
+mmutableWorkspaceStep.java
+:121)
+[        ] 	at java.base/j
+ava.util.Optional.orElseGe
+t(Unknown Source)
+[        ] 	at org.gradle.
+internal.execution.steps.A
+ssignImmutableWorkspaceSte
+p.execute(AssignImmutableW
+orkspaceStep.java:121)
+[        ] 	at org.gradle.
+internal.execution.steps.A
+ssignImmutableWorkspaceSte
+p.execute(AssignImmutableW
+orkspaceStep.java:90)
+[        ] 	at org.gradle.
+internal.execution.steps.C
+hoosePipelineStep.execute(
+ChoosePipelineStep.java:38
+)
+[        ] 	at org.gradle.
+internal.execution.steps.C
+hoosePipelineStep.execute(
+ChoosePipelineStep.java:23
+)
+[        ] 	at org.gradle.
+internal.execution.steps.E
+xecuteWorkBuildOperationFi
+ringStep.lambda$execute$2(
+ExecuteWorkBuildOperationF
+iringStep.java:67)
+[        ] 	at java.base/j
+ava.util.Optional.orElseGe
+t(Unknown Source)
+[        ] 	at org.gradle.
+internal.execution.steps.E
+xecuteWorkBuildOperationFi
+ringStep.execute(ExecuteWo
+rkBuildOperationFiringStep
+.java:67)
+[        ] 	at org.gradle.
+internal.execution.steps.E
+xecuteWorkBuildOperationFi
+ringStep.execute(ExecuteWo
+rkBuildOperationFiringStep
+.java:39)
+[   +1 ms] 	at org.gradle.
+internal.execution.steps.I
+dentityCacheStep.execute(I
+dentityCacheStep.java:46)
+[        ] 	at org.gradle.
+internal.execution.steps.I
+dentityCacheStep.execute(I
+dentityCacheStep.java:34)
+[        ] 	at org.gradle.
+internal.execution.steps.I
+dentifyStep.execute(Identi
+fyStep.java:48)
+[        ] 	at org.gradle.
+internal.execution.steps.I
+dentifyStep.execute(Identi
+fyStep.java:35)
+[        ] 	at org.gradle.
+internal.execution.impl.De
+faultExecutionEngine$1.exe
+cute(DefaultExecutionEngin
+e.java:64)
+[        ] 	at org.gradle.
+kotlin.dsl.provider.Standa
+rdKotlinScriptEvaluator$In
+terpreterHost.cachedDirFor
+(KotlinScriptEvaluator.kt:
+304)
+[        ] 	at org.gradle.
+kotlin.dsl.execution.Inter
+preter$ProgramHost.compile
+SecondStageOf(Interpreter.
+kt:469)
+[        ] 	at Program.loa
+dSecondStageFor(Unknown 
+Source)
+[        ] 	at org.gradle.
+kotlin.dsl.execution.Inter
+preter$ProgramHost.evaluat
+eSecondStageOf(Interpreter
+.kt:433)
+[        ] 	at 
+Program.execute(Unknown 
+Source)
+[   +1 ms] 	at org.gradle.
+kotlin.dsl.execution.Inter
+preter$ProgramHost.eval(In
+terpreter.kt:516)
+[        ] 	at org.gradle.
+kotlin.dsl.execution.Inter
+preter.eval(Interpreter.kt
+:194)
+[        ] 	at org.gradle.
+kotlin.dsl.provider.Standa
+rdKotlinScriptEvaluator.ev
+aluate(KotlinScriptEvaluat
+or.kt:133)
+[        ] 	at org.gradle.
+kotlin.dsl.provider.Kotlin
+ScriptPluginFactory$create
+$1.invoke(KotlinScriptPlug
+inFactory.kt:61)
+[        ] 	at org.gradle.
+kotlin.dsl.provider.Kotlin
+ScriptPluginFactory$create
+$1.invoke(KotlinScriptPlug
+inFactory.kt:52)
+[        ] 	at org.gradle.
+kotlin.dsl.provider.Kotlin
+ScriptPlugin.apply(KotlinS
+criptPlugin.kt:35)
+[        ] 	at org.gradle.
+configuration.BuildOperati
+onScriptPlugin$1.run(Build
+OperationScriptPlugin.java
+:68)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner$1.ex
+ecute(DefaultBuildOperatio
+nRunner.java:30)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner$1.ex
+ecute(DefaultBuildOperatio
+nRunner.java:27)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner$2.ex
+ecute(DefaultBuildOperatio
+nRunner.java:67)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner$2.ex
+ecute(DefaultBuildOperatio
+nRunner.java:60)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner.exec
+ute(DefaultBuildOperationR
+unner.java:167)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner.exec
+ute(DefaultBuildOperationR
+unner.java:60)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner.run(
+DefaultBuildOperationRunne
+r.java:48)
+[        ] 	at org.gradle.
+configuration.BuildOperati
+onScriptPlugin.lambda$appl
+y$0(BuildOperationScriptPl
+ugin.java:65)
+[        ] 	at org.gradle.
+internal.code.DefaultUserC
+odeApplicationContext.appl
+y(DefaultUserCodeApplicati
+onContext.java:44)
+[        ] 	at org.gradle.
+configuration.BuildOperati
+onScriptPlugin.apply(Build
+OperationScriptPlugin.java
+:65)
+[   +1 ms] 	at org.gradle.
+api.internal.project.Defau
+ltProjectStateRegistry$Pro
+jectStateImpl.lambda$apply
+ToMutableState$1(DefaultPr
+ojectStateRegistry.java:43
+5)
+[        ] 	at org.gradle.
+api.internal.project.Defau
+ltProjectStateRegistry$Pro
+jectStateImpl.fromMutableS
+tate(DefaultProjectStateRe
+gistry.java:453)
+[        ] 	at org.gradle.
+api.internal.project.Defau
+ltProjectStateRegistry$Pro
+jectStateImpl.applyToMutab
+leState(DefaultProjectStat
+eRegistry.java:434)
+[        ] 	at org.gradle.
+configuration.project.Buil
+dScriptProcessor.execute(B
+uildScriptProcessor.java:4
+6)
+[        ] 	at org.gradle.
+configuration.project.Buil
+dScriptProcessor.execute(B
+uildScriptProcessor.java:2
+7)
+[        ] 	at org.gradle.
+configuration.project.Conf
+igureActionsProjectEvaluat
+or.evaluate(ConfigureActio
+nsProjectEvaluator.java:35
+)
+[        ] 	at org.gradle.
+configuration.project.Life
+cycleProjectEvaluator$Eval
+uateProject.lambda$run$0(L
+ifecycleProjectEvaluator.j
+ava:109)
+[        ] 	at org.gradle.
+api.internal.project.Defau
+ltProjectStateRegistry$Pro
+jectStateImpl.lambda$apply
+ToMutableState$1(DefaultPr
+ojectStateRegistry.java:43
+5)
+[        ] 	at org.gradle.
+api.internal.project.Defau
+ltProjectStateRegistry$Pro
+jectStateImpl.fromMutableS
+tate(DefaultProjectStateRe
+gistry.java:453)
+[        ] 	at org.gradle.
+api.internal.project.Defau
+ltProjectStateRegistry$Pro
+jectStateImpl.applyToMutab
+leState(DefaultProjectStat
+eRegistry.java:434)
+[        ] 	at org.gradle.
+configuration.project.Life
+cycleProjectEvaluator$Eval
+uateProject.run(LifecycleP
+rojectEvaluator.java:100)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner$1.ex
+ecute(DefaultBuildOperatio
+nRunner.java:30)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner$1.ex
+ecute(DefaultBuildOperatio
+nRunner.java:27)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner$2.ex
+ecute(DefaultBuildOperatio
+nRunner.java:67)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner$2.ex
+ecute(DefaultBuildOperatio
+nRunner.java:60)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner.exec
+ute(DefaultBuildOperationR
+unner.java:167)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner.exec
+ute(DefaultBuildOperationR
+unner.java:60)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner.run(
+DefaultBuildOperationRunne
+r.java:48)
+[        ] 	at org.gradle.
+configuration.project.Life
+cycleProjectEvaluator.eval
+uate(LifecycleProjectEvalu
+ator.java:72)
+[        ] 	at org.gradle.
+api.internal.project.Defau
+ltProject.evaluateUnchecke
+d(DefaultProject.java:827)
+[        ] 	at org.gradle.
+api.internal.project.Proje
+ctLifecycleController.lamb
+da$ensureSelfConfigured$2(
+ProjectLifecycleController
+.java:88)
+[        ] 	at org.gradle.
+internal.model.StateTransi
+tionController.lambda$doTr
+ansition$14(StateTransitio
+nController.java:255)
+[        ] 	at org.gradle.
+internal.model.StateTransi
+tionController.doTransitio
+n(StateTransitionControlle
+r.java:266)
+[        ] 	at org.gradle.
+internal.model.StateTransi
+tionController.doTransitio
+n(StateTransitionControlle
+r.java:254)
+[        ] 	at org.gradle.
+internal.model.StateTransi
+tionController.lambda$mayb
+eTransitionIfNotCurrentlyT
+ransitioning$10(StateTrans
+itionController.java:199)
+[        ] 	at org.gradle.
+internal.work.DefaultSynch
+ronizer.withLock(DefaultSy
+nchronizer.java:36)
+[        ] 	at org.gradle.
+internal.model.StateTransi
+tionController.maybeTransi
+tionIfNotCurrentlyTransiti
+oning(StateTransitionContr
+oller.java:195)
+[ +822 ms] 	at org.gradle.
+api.internal.project.Proje
+ctLifecycleController.ensu
+reSelfConfigured(ProjectLi
+fecycleController.java:88)
+[   +1 ms] 	at org.gradle.
+api.internal.project.Defau
+ltProjectStateRegistry$Pro
+jectStateImpl.ensureConfig
+ured(DefaultProjectStateRe
+gistry.java:400)
+[        ] 	at org.gradle.
+api.internal.project.Defau
+ltProject.evaluationDepend
+sOn(DefaultProject.java:91
+3)
+[        ] 	at org.gradle.
+api.internal.project.Defau
+ltProject.evaluationDepend
+sOn(DefaultProject.java:90
+4)
+[        ] 	at Build_gradl
+e$3.execute(build.gradle.k
+ts:19)
+[        ] 	at Build_gradl
+e$3.execute(build.gradle.k
+ts:18)
+[        ] 	at org.gradle.
+api.internal.DefaultMutati
+onGuard$1.execute(DefaultM
+utationGuard.java:66)
+[        ] 	at org.gradle.
+internal.Actions.with(Acti
+ons.java:206)
+[        ] 	at org.gradle.
+api.internal.project.Build
+OperationCrossProjectConfi
+gurator$1.run(BuildOperati
+onCrossProjectConfigurator
+.java:68)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner$1.ex
+ecute(DefaultBuildOperatio
+nRunner.java:30)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner$1.ex
+ecute(DefaultBuildOperatio
+nRunner.java:27)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner$2.ex
+ecute(DefaultBuildOperatio
+nRunner.java:67)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner$2.ex
+ecute(DefaultBuildOperatio
+nRunner.java:60)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner.exec
+ute(DefaultBuildOperationR
+unner.java:167)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner.exec
+ute(DefaultBuildOperationR
+unner.java:60)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner.run(
+DefaultBuildOperationRunne
+r.java:48)
+[        ] 	at org.gradle.
+api.internal.project.Build
+OperationCrossProjectConfi
+gurator.lambda$runProjectC
+onfigureAction$0(BuildOper
+ationCrossProjectConfigura
+tor.java:65)
+[        ] 	at org.gradle.
+api.internal.project.Defau
+ltProjectStateRegistry$Pro
+jectStateImpl.lambda$apply
+ToMutableState$1(DefaultPr
+ojectStateRegistry.java:43
+5)
+[        ] 	at org.gradle.
+api.internal.project.Defau
+ltProjectStateRegistry$Pro
+jectStateImpl.fromMutableS
+tate(DefaultProjectStateRe
+gistry.java:453)
+[        ] 	at org.gradle.
+api.internal.project.Defau
+ltProjectStateRegistry$Pro
+jectStateImpl.applyToMutab
+leState(DefaultProjectStat
+eRegistry.java:434)
+[        ] 	at org.gradle.
+api.internal.project.Build
+OperationCrossProjectConfi
+gurator.runProjectConfigur
+eAction(BuildOperationCros
+sProjectConfigurator.java:
+65)
+[        ] 	at org.gradle.
+api.internal.project.Build
+OperationCrossProjectConfi
+gurator.access$100(BuildOp
+erationCrossProjectConfigu
+rator.java:31)
+[        ] 	at org.gradle.
+api.internal.project.Build
+OperationCrossProjectConfi
+gurator$BlockConfigureBuil
+dOperation.run(BuildOperat
+ionCrossProjectConfigurato
+r.java:106)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner$1.ex
+ecute(DefaultBuildOperatio
+nRunner.java:30)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner$1.ex
+ecute(DefaultBuildOperatio
+nRunner.java:27)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner$2.ex
+ecute(DefaultBuildOperatio
+nRunner.java:67)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner$2.ex
+ecute(DefaultBuildOperatio
+nRunner.java:60)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner.exec
+ute(DefaultBuildOperationR
+unner.java:167)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner.exec
+ute(DefaultBuildOperationR
+unner.java:60)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner.run(
+DefaultBuildOperationRunne
+r.java:48)
+[        ] 	at org.gradle.
+api.internal.project.Build
+OperationCrossProjectConfi
+gurator.runBlockConfigureA
+ction(BuildOperationCrossP
+rojectConfigurator.java:61
+)
+[        ] 	at org.gradle.
+api.internal.project.Build
+OperationCrossProjectConfi
+gurator.subprojects(BuildO
+perationCrossProjectConfig
+urator.java:47)
+[        ] 	at org.gradle.
+api.internal.project.Defau
+ltProject.subprojects(Defa
+ultProject.java:780)
+[  +11 ms] 	at org.gradle.
+api.internal.project.Defau
+ltProject.subprojects(Defa
+ultProject.java:775)
+[        ] 	at Build_gradl
+e.<init>(build.gradle.kts:
+18)
+[        ] 	at 
+Program.execute(Unknown 
+Source)
+[        ] 	at org.gradle.
+kotlin.dsl.execution.Inter
+preter$ProgramHost.eval(In
+terpreter.kt:516)
+[        ] 	at org.gradle.
+kotlin.dsl.execution.Inter
+preter$ProgramHost.evaluat
+eSecondStageOf(Interpreter
+.kt:428)
+[        ] 	at 
+Program.execute(Unknown 
+Source)
+[        ] 	at org.gradle.
+kotlin.dsl.execution.Inter
+preter$ProgramHost.eval(In
+terpreter.kt:516)
+[        ] 	at org.gradle.
+kotlin.dsl.execution.Inter
+preter.eval(Interpreter.kt
+:194)
+[        ] 	at org.gradle.
+kotlin.dsl.provider.Standa
+rdKotlinScriptEvaluator.ev
+aluate(KotlinScriptEvaluat
+or.kt:133)
+[        ] 	at org.gradle.
+kotlin.dsl.provider.Kotlin
+ScriptPluginFactory$create
+$1.invoke(KotlinScriptPlug
+inFactory.kt:61)
+[   +1 ms] 	at org.gradle.
+kotlin.dsl.provider.Kotlin
+ScriptPluginFactory$create
+$1.invoke(KotlinScriptPlug
+inFactory.kt:52)
+[        ] 	at org.gradle.
+kotlin.dsl.provider.Kotlin
+ScriptPlugin.apply(KotlinS
+criptPlugin.kt:35)
+[        ] 	at org.gradle.
+configuration.BuildOperati
+onScriptPlugin$1.run(Build
+OperationScriptPlugin.java
+:68)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner$1.ex
+ecute(DefaultBuildOperatio
+nRunner.java:30)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner$1.ex
+ecute(DefaultBuildOperatio
+nRunner.java:27)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner$2.ex
+ecute(DefaultBuildOperatio
+nRunner.java:67)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner$2.ex
+ecute(DefaultBuildOperatio
+nRunner.java:60)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner.exec
+ute(DefaultBuildOperationR
+unner.java:167)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner.exec
+ute(DefaultBuildOperationR
+unner.java:60)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner.run(
+DefaultBuildOperationRunne
+r.java:48)
+[        ] 	at org.gradle.
+configuration.BuildOperati
+onScriptPlugin.lambda$appl
+y$0(BuildOperationScriptPl
+ugin.java:65)
+[        ] 	at org.gradle.
+internal.code.DefaultUserC
+odeApplicationContext.appl
+y(DefaultUserCodeApplicati
+onContext.java:44)
+[        ] 	at org.gradle.
+configuration.BuildOperati
+onScriptPlugin.apply(Build
+OperationScriptPlugin.java
+:65)
+[        ] 	at org.gradle.
+api.internal.project.Defau
+ltProjectStateRegistry$Pro
+jectStateImpl.lambda$apply
+ToMutableState$1(DefaultPr
+ojectStateRegistry.java:43
+5)
+[        ] 	at org.gradle.
+api.internal.project.Defau
+ltProjectStateRegistry$Pro
+jectStateImpl.fromMutableS
+tate(DefaultProjectStateRe
+gistry.java:453)
+[        ] 	at org.gradle.
+api.internal.project.Defau
+ltProjectStateRegistry$Pro
+jectStateImpl.applyToMutab
+leState(DefaultProjectStat
+eRegistry.java:434)
+[        ] 	at org.gradle.
+configuration.project.Buil
+dScriptProcessor.execute(B
+uildScriptProcessor.java:4
+6)
+[        ] 	at org.gradle.
+configuration.project.Buil
+dScriptProcessor.execute(B
+uildScriptProcessor.java:2
+7)
+[        ] 	at org.gradle.
+configuration.project.Conf
+igureActionsProjectEvaluat
+or.evaluate(ConfigureActio
+nsProjectEvaluator.java:35
+)
+[        ] 	at org.gradle.
+configuration.project.Life
+cycleProjectEvaluator$Eval
+uateProject.lambda$run$0(L
+ifecycleProjectEvaluator.j
+ava:109)
+[        ] 	at org.gradle.
+api.internal.project.Defau
+ltProjectStateRegistry$Pro
+jectStateImpl.lambda$apply
+ToMutableState$1(DefaultPr
+ojectStateRegistry.java:43
+5)
+[        ] 	at org.gradle.
+api.internal.project.Defau
+ltProjectStateRegistry$Pro
+jectStateImpl.lambda$fromM
+utableState$2(DefaultProje
+ctStateRegistry.java:458)
+[        ] 	at org.gradle.
+internal.work.DefaultWorke
+rLeaseService.withReplaced
+Locks(DefaultWorkerLeaseSe
+rvice.java:359)
+[        ] 	at org.gradle.
+api.internal.project.Defau
+ltProjectStateRegistry$Pro
+jectStateImpl.fromMutableS
+tate(DefaultProjectStateRe
+gistry.java:458)
+[        ] 	at org.gradle.
+api.internal.project.Defau
+ltProjectStateRegistry$Pro
+jectStateImpl.applyToMutab
+leState(DefaultProjectStat
+eRegistry.java:434)
+[  +18 ms] 	at org.gradle.
+configuration.project.Life
+cycleProjectEvaluator$Eval
+uateProject.run(LifecycleP
+rojectEvaluator.java:100)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner$1.ex
+ecute(DefaultBuildOperatio
+nRunner.java:30)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner$1.ex
+ecute(DefaultBuildOperatio
+nRunner.java:27)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner$2.ex
+ecute(DefaultBuildOperatio
+nRunner.java:67)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner$2.ex
+ecute(DefaultBuildOperatio
+nRunner.java:60)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner.exec
+ute(DefaultBuildOperationR
+unner.java:167)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner.exec
+ute(DefaultBuildOperationR
+unner.java:60)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner.run(
+DefaultBuildOperationRunne
+r.java:48)
+[        ] 	at org.gradle.
+configuration.project.Life
+cycleProjectEvaluator.eval
+uate(LifecycleProjectEvalu
+ator.java:72)
+[        ] 	at org.gradle.
+api.internal.project.Defau
+ltProject.evaluateUnchecke
+d(DefaultProject.java:827)
+[        ] 	at org.gradle.
+api.internal.project.Proje
+ctLifecycleController.lamb
+da$ensureSelfConfigured$2(
+ProjectLifecycleController
+.java:88)
+[        ] 	at org.gradle.
+internal.model.StateTransi
+tionController.lambda$doTr
+ansition$14(StateTransitio
+nController.java:255)
+[   +1 ms] 	at org.gradle.
+internal.model.StateTransi
+tionController.doTransitio
+n(StateTransitionControlle
+r.java:266)
+[        ] 	at org.gradle.
+internal.model.StateTransi
+tionController.doTransitio
+n(StateTransitionControlle
+r.java:254)
+[        ] 	at org.gradle.
+internal.model.StateTransi
+tionController.lambda$mayb
+eTransitionIfNotCurrentlyT
+ransitioning$10(StateTrans
+itionController.java:199)
+[        ] 	at org.gradle.
+internal.work.DefaultSynch
+ronizer.withLock(DefaultSy
+nchronizer.java:36)
+[        ] 	at org.gradle.
+internal.model.StateTransi
+tionController.maybeTransi
+tionIfNotCurrentlyTransiti
+oning(StateTransitionContr
+oller.java:195)
+[        ] 	at org.gradle.
+api.internal.project.Proje
+ctLifecycleController.ensu
+reSelfConfigured(ProjectLi
+fecycleController.java:88)
+[        ] 	at org.gradle.
+api.internal.project.Defau
+ltProjectStateRegistry$Pro
+jectStateImpl.ensureConfig
+ured(DefaultProjectStateRe
+gistry.java:400)
+[        ] 	at org.gradle.
+execution.TaskPathProjectE
+valuator.configure(TaskPat
+hProjectEvaluator.java:70)
+[        ] 	at org.gradle.
+execution.TaskPathProjectE
+valuator.configureHierarch
+y(TaskPathProjectEvaluator
+.java:84)
+[        ] 	at org.gradle.
+configuration.DefaultProje
+ctsPreparer.prepareProject
+s(DefaultProjectsPreparer.
+java:50)
+[        ] 	at org.gradle.
+configuration.BuildTreePre
+paringProjectsPreparer.pre
+pareProjects(BuildTreePrep
+aringProjectsPreparer.java
+:65)
+[        ] 	at org.gradle.
+configuration.BuildOperati
+onFiringProjectsPreparer$C
+onfigureBuild.run(BuildOpe
+rationFiringProjectsPrepar
+er.java:52)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner$1.ex
+ecute(DefaultBuildOperatio
+nRunner.java:30)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner$1.ex
+ecute(DefaultBuildOperatio
+nRunner.java:27)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner$2.ex
+ecute(DefaultBuildOperatio
+nRunner.java:67)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner$2.ex
+ecute(DefaultBuildOperatio
+nRunner.java:60)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner.exec
+ute(DefaultBuildOperationR
+unner.java:167)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner.exec
+ute(DefaultBuildOperationR
+unner.java:60)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner.run(
+DefaultBuildOperationRunne
+r.java:48)
+[        ] 	at org.gradle.
+configuration.BuildOperati
+onFiringProjectsPreparer.p
+repareProjects(BuildOperat
+ionFiringProjectsPreparer.
+java:40)
+[        ] 	at org.gradle.
+initialization.VintageBuil
+dModelController.lambda$pr
+epareProjects$2(VintageBui
+ldModelController.java:84)
+[  +39 ms] 	at org.gradle.
+internal.model.StateTransi
+tionController.lambda$doTr
+ansition$14(StateTransitio
+nController.java:255)
+[        ] 	at org.gradle.
+internal.model.StateTransi
+tionController.doTransitio
+n(StateTransitionControlle
+r.java:266)
+[        ] 	at org.gradle.
+internal.model.StateTransi
+tionController.doTransitio
+n(StateTransitionControlle
+r.java:254)
+[        ] 	at org.gradle.
+internal.model.StateTransi
+tionController.lambda$tran
+sitionIfNotPreviously$11(S
+tateTransitionController.j
+ava:213)
+[        ] 	at org.gradle.
+internal.work.DefaultSynch
+ronizer.withLock(DefaultSy
+nchronizer.java:36)
+[        ] 	at org.gradle.
+internal.model.StateTransi
+tionController.transitionI
+fNotPreviously(StateTransi
+tionController.java:209)
+[        ] 	at org.gradle.
+initialization.VintageBuil
+dModelController.preparePr
+ojects(VintageBuildModelCo
+ntroller.java:84)
+[        ] 	at org.gradle.
+initialization.VintageBuil
+dModelController.prepareTo
+ScheduleTasks(VintageBuild
+ModelController.java:71)
+[        ] 	at org.gradle.
+internal.build.DefaultBuil
+dLifecycleController.lambd
+a$prepareToScheduleTasks$6
+(DefaultBuildLifecycleCont
+roller.java:175)
+[        ] 	at org.gradle.
+internal.model.StateTransi
+tionController.lambda$doTr
+ansition$14(StateTransitio
+nController.java:255)
+[        ] 	at org.gradle.
+internal.model.StateTransi
+tionController.doTransitio
+n(StateTransitionControlle
+r.java:266)
+[        ] 	at org.gradle.
+internal.model.StateTransi
+tionController.doTransitio
+n(StateTransitionControlle
+r.java:254)
+[        ] 	at org.gradle.
+internal.model.StateTransi
+tionController.lambda$mayb
+eTransition$9(StateTransit
+ionController.java:190)
+[        ] 	at org.gradle.
+internal.work.DefaultSynch
+ronizer.withLock(DefaultSy
+nchronizer.java:36)
+[        ] 	at org.gradle.
+internal.model.StateTransi
+tionController.maybeTransi
+tion(StateTransitionContro
+ller.java:186)
+[        ] 	at org.gradle.
+internal.build.DefaultBuil
+dLifecycleController.prepa
+reToScheduleTasks(DefaultB
+uildLifecycleController.ja
+va:173)
+[        ] 	at org.gradle.
+internal.buildtree.Default
+BuildTreeWorkPreparer.sche
+duleRequestedTasks(Default
+BuildTreeWorkPreparer.java
+:36)
+[        ] 	at org.gradle.
+internal.cc.impl.VintageBu
+ildTreeWorkController$sche
+duleAndRunRequestedTasks$1
+.apply(VintageBuildTreeWor
+kController.kt:36)
+[        ] 	at org.gradle.
+internal.cc.impl.VintageBu
+ildTreeWorkController$sche
+duleAndRunRequestedTasks$1
+.apply(VintageBuildTreeWor
+kController.kt:35)
+[        ] 	at org.gradle.
+composite.internal.Default
+IncludedBuildTaskGraph.wit
+hNewWorkGraph(DefaultInclu
+dedBuildTaskGraph.java:112
+)
+[        ] 	at org.gradle.
+internal.cc.impl.VintageBu
+ildTreeWorkController.sche
+duleAndRunRequestedTasks(V
+intageBuildTreeWorkControl
+ler.kt:35)
+[        ] 	at org.gradle.
+internal.buildtree.Default
+BuildTreeLifecycleControll
+er.lambda$scheduleAndRunTa
+sks$1(DefaultBuildTreeLife
+cycleController.java:77)
+[        ] 	at org.gradle.
+internal.buildtree.Default
+BuildTreeLifecycleControll
+er.lambda$runBuild$4(Defau
+ltBuildTreeLifecycleContro
+ller.java:120)
+[        ] 	at org.gradle.
+internal.model.StateTransi
+tionController.lambda$tran
+sition$6(StateTransitionCo
+ntroller.java:169)
+[        ] 	at org.gradle.
+internal.model.StateTransi
+tionController.doTransitio
+n(StateTransitionControlle
+r.java:266)
+[        ] 	at org.gradle.
+internal.model.StateTransi
+tionController.lambda$tran
+sition$7(StateTransitionCo
+ntroller.java:169)
+[        ] 	at org.gradle.
+internal.work.DefaultSynch
+ronizer.withLock(DefaultSy
+nchronizer.java:46)
+[        ] 	at org.gradle.
+internal.model.StateTransi
+tionController.transition(
+StateTransitionController.
+java:169)
+[        ] 	at org.gradle.
+internal.buildtree.Default
+BuildTreeLifecycleControll
+er.runBuild(DefaultBuildTr
+eeLifecycleController.java
+:117)
+[        ] 	at org.gradle.
+internal.buildtree.Default
+BuildTreeLifecycleControll
+er.scheduleAndRunTasks(Def
+aultBuildTreeLifecycleCont
+roller.java:77)
+[        ] 	at org.gradle.
+internal.buildtree.Default
+BuildTreeLifecycleControll
+er.scheduleAndRunTasks(Def
+aultBuildTreeLifecycleCont
+roller.java:72)
+[        ] 	at org.gradle.
+tooling.internal.provider.
+ExecuteBuildActionRunner.r
+un(ExecuteBuildActionRunne
+r.java:31)
+[        ] 	at org.gradle.
+launcher.exec.ChainingBuil
+dActionRunner.run(Chaining
+BuildActionRunner.java:35)
+[        ] 	at org.gradle.
+internal.buildtree.Problem
+ReportingBuildActionRunner
+.run(ProblemReportingBuild
+ActionRunner.java:49)
+[        ] 	at org.gradle.
+launcher.exec.BuildOutcome
+ReportingBuildActionRunner
+.run(BuildOutcomeReporting
+BuildActionRunner.java:71)
+[        ] 	at org.gradle.
+tooling.internal.provider.
+FileSystemWatchingBuildAct
+ionRunner.run(FileSystemWa
+tchingBuildActionRunner.ja
+va:135)
+[        ] 	at org.gradle.
+launcher.exec.BuildComplet
+ionNotifyingBuildActionRun
+ner.run(BuildCompletionNot
+ifyingBuildActionRunner.ja
+va:41)
+[        ] 	at org.gradle.
+launcher.exec.RootBuildLif
+ecycleBuildActionExecutor.
+lambda$execute$0(RootBuild
+LifecycleBuildActionExecut
+or.java:54)
+[        ] 	at org.gradle.
+composite.internal.Default
+RootBuildState.run(Default
+RootBuildState.java:130)
+[        ] 	at org.gradle.
+launcher.exec.RootBuildLif
+ecycleBuildActionExecutor.
+execute(RootBuildLifecycle
+BuildActionExecutor.java:5
+4)
+[        ] 	at org.gradle.
+internal.buildtree.InitDep
+recationLoggingActionExecu
+tor.execute(InitDeprecatio
+nLoggingActionExecutor.jav
+a:62)
+[        ] 	at org.gradle.
+internal.buildtree.InitPro
+blems.execute(InitProblems
+.java:36)
+[        ] 	at org.gradle.
+internal.buildtree.Default
+BuildTreeContext.execute(D
+efaultBuildTreeContext.jav
+a:40)
+[        ] 	at org.gradle.
+launcher.exec.BuildTreeLif
+ecycleBuildActionExecutor.
+lambda$execute$0(BuildTree
+LifecycleBuildActionExecut
+or.java:71)
+[        ] 	at org.gradle.
+internal.buildtree.BuildTr
+eeState.run(BuildTreeState
+.java:60)
+[        ] 	at org.gradle.
+launcher.exec.BuildTreeLif
+ecycleBuildActionExecutor.
+execute(BuildTreeLifecycle
+BuildActionExecutor.java:7
+1)
+[        ] 	at org.gradle.
+launcher.exec.RunAsBuildOp
+erationBuildActionExecutor
+$2.call(RunAsBuildOperatio
+nBuildActionExecutor.java:
+67)
+[        ] 	at org.gradle.
+launcher.exec.RunAsBuildOp
+erationBuildActionExecutor
+$2.call(RunAsBuildOperatio
+nBuildActionExecutor.java:
+63)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner$Call
+ableBuildOperationWorker.e
+xecute(DefaultBuildOperati
+onRunner.java:210)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner$Call
+ableBuildOperationWorker.e
+xecute(DefaultBuildOperati
+onRunner.java:205)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner$2.ex
+ecute(DefaultBuildOperatio
+nRunner.java:67)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner$2.ex
+ecute(DefaultBuildOperatio
+nRunner.java:60)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner.exec
+ute(DefaultBuildOperationR
+unner.java:167)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner.exec
+ute(DefaultBuildOperationR
+unner.java:60)
+[        ] 	at org.gradle.
+internal.operations.Defaul
+tBuildOperationRunner.call
+(DefaultBuildOperationRunn
+er.java:54)
+[        ] 	at org.gradle.
+launcher.exec.RunAsBuildOp
+erationBuildActionExecutor
+.execute(RunAsBuildOperati
+onBuildActionExecutor.java
+:63)
+[        ] 	at org.gradle.
+launcher.exec.RunAsWorkerT
+hreadBuildActionExecutor.l
+ambda$execute$0(RunAsWorke
+rThreadBuildActionExecutor
+.java:36)
+[        ] 	at org.gradle.
+internal.work.DefaultWorke
+rLeaseService.withLocks(De
+faultWorkerLeaseService.ja
+va:263)
+[        ] 	at org.gradle.
+internal.work.DefaultWorke
+rLeaseService.runAsWorkerT
+hread(DefaultWorkerLeaseSe
+rvice.java:127)
+[        ] 	at org.gradle.
+launcher.exec.RunAsWorkerT
+hreadBuildActionExecutor.e
+xecute(RunAsWorkerThreadBu
+ildActionExecutor.java:36)
+[        ] 	at org.gradle.
+tooling.internal.provider.
+continuous.ContinuousBuild
+ActionExecutor.execute(Con
+tinuousBuildActionExecutor
+.java:110)
+[        ] 	at org.gradle.
+tooling.internal.provider.
+SubscribableBuildActionExe
+cutor.execute(Subscribable
+BuildActionExecutor.java:6
+4)
+[        ] 	at org.gradle.
+internal.session.DefaultBu
+ildSessionContext.execute(
+DefaultBuildSessionContext
+.java:46)
+[        ] 	at org.gradle.
+internal.buildprocess.exec
+ution.BuildSessionLifecycl
+eBuildActionExecutor$Actio
+nImpl.apply(BuildSessionLi
+fecycleBuildActionExecutor
+.java:92)
+[   +1 ms] 	at org.gradle.
+internal.buildprocess.exec
+ution.BuildSessionLifecycl
+eBuildActionExecutor$Actio
+nImpl.apply(BuildSessionLi
+fecycleBuildActionExecutor
+.java:80)
+[        ] 	at org.gradle.
+internal.session.BuildSess
+ionState.run(BuildSessionS
+tate.java:73)
+[        ] 	at org.gradle.
+internal.buildprocess.exec
+ution.BuildSessionLifecycl
+eBuildActionExecutor.execu
+te(BuildSessionLifecycleBu
+ildActionExecutor.java:62)
+[        ] 	at org.gradle.
+internal.buildprocess.exec
+ution.BuildSessionLifecycl
+eBuildActionExecutor.execu
+te(BuildSessionLifecycleBu
+ildActionExecutor.java:41)
+[        ] 	at org.gradle.
+internal.buildprocess.exec
+ution.StartParamsValidatin
+gActionExecutor.execute(St
+artParamsValidatingActionE
+xecutor.java:64)
+[        ] 	at org.gradle.
+internal.buildprocess.exec
+ution.StartParamsValidatin
+gActionExecutor.execute(St
+artParamsValidatingActionE
+xecutor.java:32)
+[        ] 	at org.gradle.
+internal.buildprocess.exec
+ution.SessionFailureReport
+ingActionExecutor.execute(
+SessionFailureReportingAct
+ionExecutor.java:51)
+[        ] 	at org.gradle.
+internal.buildprocess.exec
+ution.SessionFailureReport
+ingActionExecutor.execute(
+SessionFailureReportingAct
+ionExecutor.java:39)
+[        ] 	at org.gradle.
+internal.buildprocess.exec
+ution.SetupLoggingActionEx
+ecutor.execute(SetupLoggin
+gActionExecutor.java:47)
+[        ] 	at org.gradle.
+internal.buildprocess.exec
+ution.SetupLoggingActionEx
+ecutor.execute(SetupLoggin
+gActionExecutor.java:31)
+[        ] 4 actionable tasks: 4 up-to-date
+[        ] Watched directory hierarchies: [C:\flutter\flutter\packages\flutter_tools\gradle]
+[        ] 	at org.gradle.
+launcher.daemon.server.exe
+c.ExecuteBuild.doBuild(Exe
+cuteBuild.java:70)
+[        ] 	at org.gradle.
+launcher.daemon.server.exe
+c.BuildCommandOnly.execute
+(BuildCommandOnly.java:37)
+[        ] 	at org.gradle.
+launcher.daemon.server.api
+.DaemonCommandExecution.pr
+oceed(DaemonCommandExecuti
+on.java:104)
+[        ] 	at org.gradle.
+launcher.daemon.server.exe
+c.WatchForDisconnection.ex
+ecute(WatchForDisconnectio
+n.java:39)
+[        ] 	at org.gradle.
+launcher.daemon.server.api
+.DaemonCommandExecution.pr
+oceed(DaemonCommandExecuti
+on.java:104)
+[        ] 	at org.gradle.
+launcher.daemon.server.exe
+c.ResetDeprecationLogger.e
+xecute(ResetDeprecationLog
+ger.java:29)
+[        ] 	at org.gradle.
+launcher.daemon.server.api
+.DaemonCommandExecution.pr
+oceed(DaemonCommandExecuti
+on.java:104)
+[        ] 	at org.gradle.
+launcher.daemon.server.exe
+c.RequestStopIfSingleUsedD
+aemon.execute(RequestStopI
+fSingleUsedDaemon.java:35)
+[        ] 	at org.gradle.
+launcher.daemon.server.api
+.DaemonCommandExecution.pr
+oceed(DaemonCommandExecuti
+on.java:104)
+[        ] 	at org.gradle.
+launcher.daemon.server.exe
+c.ForwardClientInput.lambd
+a$execute$0(ForwardClientI
+nput.java:40)
+[        ] 	at org.gradle.
+internal.daemon.clientinpu
+t.ClientInputForwarder.for
+wardInput(ClientInputForwa
+rder.java:80)
+[        ] 	at org.gradle.
+launcher.daemon.server.exe
+c.ForwardClientInput.execu
+te(ForwardClientInput.java
+:37)
+[        ] 	at org.gradle.
+launcher.daemon.server.api
+.DaemonCommandExecution.pr
+oceed(DaemonCommandExecuti
+on.java:104)
+[        ] 	at org.gradle.
+launcher.daemon.server.exe
+c.LogAndCheckHealth.execut
+e(LogAndCheckHealth.java:6
+4)
+[        ] 	at org.gradle.
+launcher.daemon.server.api
+.DaemonCommandExecution.pr
+oceed(DaemonCommandExecuti
+on.java:104)
+[        ] 	at org.gradle.
+launcher.daemon.server.exe
+c.LogToClient.doBuild(LogT
+oClient.java:63)
+[        ] 	at org.gradle.
+launcher.daemon.server.exe
+c.BuildCommandOnly.execute
+(BuildCommandOnly.java:37)
+[        ] 	at org.gradle.
+launcher.daemon.server.api
+.DaemonCommandExecution.pr
+oceed(DaemonCommandExecuti
+on.java:104)
+[        ] 	at org.gradle.
+launcher.daemon.server.exe
+c.EstablishBuildEnvironmen
+t.doBuild(EstablishBuildEn
+vironment.java:84)
+[        ] 	at org.gradle.
+launcher.daemon.server.exe
+c.BuildCommandOnly.execute
+(BuildCommandOnly.java:37)
+[        ] 	at org.gradle.
+launcher.daemon.server.api
+.DaemonCommandExecution.pr
+oceed(DaemonCommandExecuti
+on.java:104)
+[        ] 	at org.gradle.
+launcher.daemon.server.exe
+c.StartBuildOrRespondWithB
+usy$1.run(StartBuildOrResp
+ondWithBusy.java:52)
+[        ] 	at org.gradle.
+launcher.daemon.server.Dae
+monStateCoordinator.lambda
+$runCommand$0(DaemonStateC
+oordinator.java:321)
+[        ] 	at org.gradle.
+internal.concurrent.Execut
+orPolicy$CatchAndRecordFai
+lures.onExecute(ExecutorPo
+licy.java:64)
+[        ] 	at org.gradle.
+internal.concurrent.Abstra
+ctManagedExecutor$1.run(Ab
+stractManagedExecutor.java
+:48)
+[        ] 	at java.base/j
+ava.util.concurrent.Thread
+PoolExecutor.runWorker(Unk
+nown Source)
+[        ] 	at java.base/j
+ava.util.concurrent.Thread
+PoolExecutor$Worker.run(Un
+known Source)
+[        ] 	at java.base/j
+ava.lang.Thread.run(Unknow
+n Source)
+[        ] BUILD FAILED 
+in 9s
+[ +147 ms] Running Gradle task 'assembleDebug'... (completed in 11.4s)
+[+1600 ms] Error: Gradle 
+task assembleDebug failed 
+with exit code 1
+[   +3 ms] "flutter run" took 15,646ms.
+[ +122 ms] 
+           #0      
+throwToolExit (package:flu
+tter_tools/src/base/common
+.dart:34:3)
+           #1      
+RunCommand.runCommand (pac
+kage:flutter_tools/src/com
+mands/run.dart:897:9)
+           <asynchronous 
+suspension>
+           #2      Flutter
+Command.run.<anonymous 
+closure> (package:flutter_
+tools/src/runner/flutter_c
+ommand.dart:1559:27)
+           <asynchronous 
+suspension>
+           #3      
+AppContext.run.<anonymous 
+closure> (package:flutter_
+tools/src/base/context.dar
+t:154:19)
+           <asynchronous 
+suspension>
+           #4      
+CommandRunner.runCommand (
+package:args/command_runne
+r.dart:212:13)
+           <asynchronous 
+suspension>
+           #5      Flutter
+CommandRunner.runCommand.<
+anonymous closure> (packag
+e:flutter_tools/src/runner
+/flutter_command_runner.da
+rt:487:9)
+           <asynchronous 
+suspension>
+           #6      
+AppContext.run.<anonymous 
+closure> (package:flutter_
+tools/src/base/context.dar
+t:154:19)
+           <asynchronous 
+suspension>
+           #7      Flutter
+CommandRunner.runCommand (
+package:flutter_tools/src/
+runner/flutter_command_run
+ner.dart:422:5)
+           <asynchronous 
+suspension>
+           #8      
+run.<anonymous 
+closure>.<anonymous 
+closure> (package:flutter_
+tools/runner.dart:104:11)
+           <asynchronous 
+suspension>
+           #9      
+AppContext.run.<anonymous 
+closure> (package:flutter_
+tools/src/base/context.dar
+t:154:19)
+           <asynchronous 
+suspension>
+           #10     main (p
+ackage:flutter_tools/execu
+table.dart:103:3)
+           <asynchronous 
+suspension>
+
+
+[        ] Running 3 shutdown hooks
+[   +9 ms] Shutdown hooks complete
+[ +118 ms] exiting with code 1

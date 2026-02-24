@@ -1,0 +1,858 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart IoT Micro-Climate Greenhouse Monitor</title>
+    <!-- Tailwind CSS with Typography Plugin -->
+    <script src="https://cdn.tailwindcss.com?plugins=typography"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    typography: {
+                        DEFAULT: {
+                            css: {
+                                maxWidth: 'none',
+                                color: '#334155',
+                                h2: { color: '#0f766e', borderBottom: '2px solid #ccfbf1', paddingBottom: '0.5rem', marginTop: '2.5rem' },
+                                h3: { color: '#115e59', marginTop: '2rem' },
+                                pre: { backgroundColor: '#0f172a', color: '#f8fafc', borderRadius: '0.75rem', boxShadow: '0 4px 6px -1px rgb(0 0 0 / 0.1)' },
+                                code: { color: '#115e59', backgroundColor: '#f0fdfa', padding: '0.2rem 0.4rem', borderRadius: '0.25rem', fontWeight: '600' },
+                                'code::before': { content: '""' },
+                                'code::after': { content: '""' },
+                                table: { width: '100%', borderRadius: '0.5rem', overflow: 'hidden', borderCollapse: 'collapse' },
+                                thead: { backgroundColor: '#f8fafc', borderBottom: '2px solid #e2e8f0' },
+                                th: { padding: '0.75rem 1rem', textAlign: 'left', fontWeight: '600', color: '#475569' },
+                                td: { padding: '0.75rem 1rem', borderBottom: '1px solid #e2e8f0' },
+                                tbody: { tr: { '&:last-child td': { borderBottom: 'none' } } },
+                                a: { color: '#0d9488', textDecoration: 'none', '&:hover': { textDecoration: 'underline' } }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom scrollbar for pre blocks */
+        pre::-webkit-scrollbar { height: 8px; width: 8px; }
+        pre::-webkit-scrollbar-track { background: #1e293b; border-radius: 4px; }
+        pre::-webkit-scrollbar-thumb { background: #475569; border-radius: 4px; }
+        pre::-webkit-scrollbar-thumb:hover { background: #64748b; }
+        
+        /* Placeholder box for images */
+        .image-placeholder {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            background-color: #f8fafc;
+            border: 2px dashed #cbd5e1;
+            border-radius: 0.75rem;
+            padding: 3rem 1rem;
+            color: #64748b;
+            margin: 2rem 0;
+            text-align: center;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 font-sans text-gray-800 antialiased p-4 sm:p-8">
+
+    <div class="max-w-5xl mx-auto bg-white shadow-xl rounded-2xl overflow-hidden">
+        
+        <!-- Header Section -->
+        <header class="bg-gradient-to-r from-teal-700 to-cyan-800 text-white p-8 sm:p-12">
+            <div class="uppercase tracking-wider text-teal-100 font-semibold text-sm mb-2">Project Report</div>
+            <h1 class="text-3xl sm:text-4xl font-extrabold leading-tight">Smart IoT Micro-Climate Greenhouse Monitor</h1>
+        </header>
+
+        <!-- Main Content -->
+        <main class="p-8 sm:p-12 prose prose-slate">
+            
+            <h2>1. Introduction & Objectives</h2>
+            <p>The Smart IoT Micro-Climate Greenhouse Monitor is a project that automatically monitors temperature and humidity inside a greenhouse environment and alerts the user when conditions become dangerous for the active crop. Unlike standard monitors with fixed limits, this system features a <strong>User-Configurable Plant Profile System</strong>. The user can wirelessly select a specific crop (Waling-waling, Durian, or Mangosteen) via a companion Android application, which dynamically adjusts the safety thresholds on the device. This makes the system adaptable to different crops without modifying the hardware or re-uploading code.</p>
+            
+            <p><strong>Objectives:</strong></p>
+            <ul>
+                <li>To design a system that detects temperature and humidity using a DHT11 sensor.</li>
+                <li>To implement a Plant Profile feature that allows the user to switch safety thresholds instantly based on the specific plant being grown.</li>
+                <li>To apply Arduino programming and basic electronics in a practical agricultural monitoring project.</li>
+                <li>To integrate IoT features for remote monitoring and control via Bluetooth, using a companion Android application built with Flutter.</li>
+            </ul>
+
+            <h2>2. Project Description</h2>
+            <p>The project works by connecting a DHT11 temperature and humidity sensor to an Arduino Uno. The Arduino reads the environmental data every 2 seconds and compares it against the active plant profile's temperature limits.</p>
+            <ul>
+                <li>When the temperature is within the safe range, the system is silent and the LED is OFF (<strong>Safe Zone</strong>).</li>
+                <li>When the temperature rises above the maximum limit, the buzzer fast-beeps and the LED turns ON (<strong>Critical Heat</strong>).</li>
+                <li>When the temperature drops below the minimum limit, the buzzer slow-beeps (<strong>Warning Cold</strong>).</li>
+                <li>When the sensor is disconnected or malfunctions, the system enters a fail-safe state with an error tone and LED alert (<strong>Sensor Error</strong>).</li>
+            </ul>
+            <p>With IoT enhancement, all sensor data and system status are transmitted wirelessly via an HC-05 Bluetooth module to a companion Android application built with Flutter. The app displays live temperature, humidity, status, and the active plant profile. The user can also switch between three plant profiles directly from the app, and the Arduino immediately adjusts its safety thresholds in response.</p>
+            
+            <p><strong>The three available plant profiles are:</strong></p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Profile</th>
+                        <th>Plant</th>
+                        <th>Max Temp</th>
+                        <th>Min Temp</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>A</td><td>Waling-waling</td><td>35°C</td><td>15°C</td></tr>
+                    <tr class="bg-gray-50"><td>B</td><td>Durian</td><td>32°C</td><td>22°C</td></tr>
+                    <tr><td>C</td><td>Mangosteen</td><td>30°C</td><td>20°C</td></tr>
+                </tbody>
+            </table>
+
+            <h2>3. Materials & Components</h2>
+            <ul>
+                <li>Arduino Uno R3 (1)</li>
+                <li>DHT11 Temperature and Humidity Module (1)</li>
+                <li>HC-05 Bluetooth Module (1)</li>
+                <li>Active Piezo Buzzer (1)</li>
+                <li>Red LED — Built-in on Arduino Uno, Pin 13 (1)</li>
+                <li>1kΩ Resistor (1) — for HC-05 RX voltage divider</li>
+                <li>2kΩ Resistor (1) — for HC-05 RX voltage divider</li>
+                <li>Breadboard and Jumper Wires</li>
+                <li>USB Cable (for power and code upload)</li>
+                <li>Android Phone with Flutter app installed (1)</li>
+            </ul>
+
+            <h2>4. Circuit Diagram</h2>
+            
+            <h3>Pin Mapping:</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Component</th>
+                        <th>Arduino Pin</th>
+                        <th>Notes</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>DHT11 Data</td><td>Pin 2</td><td>Some modules have built-in pull-up resistor</td></tr>
+                    <tr class="bg-gray-50"><td>HC-05 TX → Arduino</td><td>Pin 10</td><td>SoftwareSerial RX</td></tr>
+                    <tr><td>HC-05 RX ← Arduino</td><td>Pin 11</td><td>Through voltage divider (1kΩ + 2kΩ)</td></tr>
+                    <tr class="bg-gray-50"><td>Buzzer (+)</td><td>Pin 8</td><td>Piezo buzzer, (−) to GND</td></tr>
+                    <tr><td>Red LED</td><td>Pin 13</td><td>Built-in LED on Arduino Uno, no wiring needed</td></tr>
+                </tbody>
+            </table>
+
+            <h3>Wiring Layout:</h3>
+<pre><code>                      ┌─────────────────────────┐
+                      │      ARDUINO UNO R3     │
+                      │                         │
+DHT11 Module          │  5V ──── VCC (DHT11)    │
+┌──────────┐          │          VCC (HC-05)    │
+│ VCC      │──────────│                         │
+│ DATA     │──────────│  Pin 2 ← DHT11 Data     │
+│ GND      │──────────│                         │
+└──────────┘          │  GND ─── GND (DHT11)    │
+                      │          GND (HC-05)    │
+HC-05 Module          │          GND (Buzzer −) │
+┌──────────┐          │                         │
+│ VCC      │──────────│  5V                     │
+│ GND      │──────────│  GND                    │
+│ TXD      │──────────│  Pin 10 ← HC-05 TX      │
+│ RXD      │←─[divider]─ Pin 11 → HC-05 RX      │
+└──────────┘          │                         │
+                      │  Pin 8 ──→ Buzzer (+)   │
+Buzzer                │  Pin 13 ── Built-in LED │
+┌──────────┐          │         (no wiring)     │
+│ +        │──────────│                         │
+│ −        │──────────│  GND                    │
+└──────────┘          └─────────────────────────┘
+
+HC-05 RX Voltage Divider:
+Pin 11 ──[1kΩ]──┬──[2kΩ]── GND
+                 └── HC-05 RXD (receives ~3.3V)
+
+Power: USB cable from laptop (5V)</code></pre>
+
+            <div class="image-placeholder">
+                <svg class="w-12 h-12 mb-3 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+                <span>(Insert actual circuit photo here)</span>
+            </div>
+
+            <h2>5. IoT Architecture</h2>
+            <p>The IoT architecture of the Smart Greenhouse Monitor follows three main layers:</p>
+            <ol>
+                <li><strong>Perception Layer (Sensors):</strong> The DHT11 module detects real-time temperature and humidity inside the greenhouse environment. The Arduino processes this data and compares it against the active plant profile's safety thresholds.</li>
+                <li><strong>Network Layer (Connectivity):</strong> The HC-05 Bluetooth module provides wireless serial communication between the Arduino and the user's Android smartphone. Data is transmitted every 1 second in a structured CSV format. Commands from the app (profile switching) are received as single-character messages.</li>
+                <li><strong>Application Layer (User Interface):</strong> A companion Android application built with Flutter displays live temperature, humidity, system status, and the active plant profile. The user can switch between three crop profiles directly from the app. The app provides color-coded background transitions (green for safe, red for critical heat, blue for warning cold, orange for sensor error) for immediate visual feedback.</li>
+            </ol>
+
+<pre><code>┌─────────────────────────────────────────────────────┐
+│              APPLICATION LAYER                      │
+│                                                     │
+│   Flutter Android App                               │
+│   • Live temperature and humidity display           │
+│   • Color-coded status background                   │
+│   • Plant profile switching (A / B / C buttons)     │
+│   • Active profile highlight with checkmark         │
+└──────────────────────┬──────────────────────────────┘
+                       │  Bluetooth Classic (SPP)
+                       │  Data: CSV every 1 second
+                       │  Commands: Single character
+┌──────────────────────┴──────────────────────────────┐
+│              NETWORK LAYER                          │
+│                                                     │
+│   HC-05 Bluetooth Module                            │
+│   • Paired with Android phone                       │
+│   • 9600 baud serial communication                  │
+│   • Two-way: Data out / Commands in                 │
+└──────────────────────┬──────────────────────────────┘
+                       │  Serial (Pins 10, 11)
+┌──────────────────────┴──────────────────────────────┐
+│              PERCEPTION LAYER                       │
+│                                                     │
+│   Arduino Uno R3 + DHT11 Sensor                     │
+│   • Reads temperature and humidity every 2 seconds  │
+│   • Compares against active plant profile limits    │
+│   • Triggers buzzer (fast/slow) and LED alerts      │
+│   • Stores 3 plant profiles in memory               │
+│   • Responds to profile switch commands instantly   │
+└─────────────────────────────────────────────────────┘</code></pre>
+
+            <div class="image-placeholder">
+                <svg class="w-12 h-12 mb-3 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16V4m0 0L3 8m4-4l4 4m6 0v12m0 0l4-4m-4 4l-4-4"></path></svg>
+                <span>(Insert IoT architecture diagram here)</span>
+            </div>
+
+            <h2>6. Project Process</h2>
+            <ol>
+                <li><strong>Assemble the circuit</strong> — Connect the DHT11 sensor to Pin 2, the HC-05 Bluetooth module to Pins 10 and 11 (with voltage divider on RX), and the buzzer to Pin 8. The built-in LED on Pin 13 requires no external wiring.</li>
+                <li><strong>Install required libraries</strong> — Open Arduino IDE → Sketch → Include Library → Manage Libraries. Search and install "DHT sensor library" by Adafruit and "Adafruit Unified Sensor."</li>
+                <li><strong>Write the Arduino code</strong> — Program the Arduino to read the DHT11 sensor using non-blocking timing (millis), compare readings against the active plant profile's limits, control the buzzer and LED based on the status, receive Bluetooth commands for profile switching, and transmit data to the app every 1 second.</li>
+                <li><strong>Upload the code</strong> — Connect the Arduino to the laptop via USB and upload the program using Arduino IDE. Open Serial Monitor at 9600 baud to verify startup message and live sensor readings.</li>
+                <li><strong>Build the Flutter app</strong> — Create the companion Android application using Flutter with the <code>flutter_bluetooth_serial</code> package. The app connects to the HC-05, receives and parses the CSV data stream, displays live readings, and sends profile switch commands.</li>
+                <li><strong>Pair the HC-05 with the phone</strong> — Go to the Android phone's Bluetooth settings, scan for devices, and pair with "HC-05" using PIN 1234 (or 0000).</li>
+                <li><strong>Test the project</strong> — Open the Flutter app, connect to HC-05, select the Mangosteen profile (tightest heat limit at 30°C), and simulate heat by breathing on the DHT11 sensor. Verify that the buzzer fast-beeps, the LED turns ON, and the app background turns red. Then switch to the Waling-waling profile (35°C limit) and verify the alarm stops immediately because the current temperature is now within the safe range.</li>
+            </ol>
+
+            <h2>7. Software Code</h2>
+            
+            <h3>Arduino Code (C++)</h3>
+<pre><code class="language-cpp">// ============================================================
+// Smart IoT Micro-Climate Greenhouse Monitor
+// Version: 1.0
+// Team: Amorcillo, Lelis, Noseñas
+// Subject: IT10 (11120) | Instructor: Lloyd Ryan Largo
+// ============================================================
+
+#include &lt;SoftwareSerial.h&gt;
+#include &lt;DHT.h&gt;
+
+// PIN DEFINITIONS
+#define DHT_PIN    2    // DHT11 Data Pin
+#define BUZZER     8    // Piezo Buzzer
+#define LED_ALERT  13   // Built-in LED
+#define BT_RX      10   // Arduino RX &lt;- HC-05 TX
+#define BT_TX      11   // Arduino TX -&gt; HC-05 RX
+
+// SYSTEM CONFIGURATION
+#define DHT_TYPE       DHT11
+#define READ_INTERVAL  2000  // Sensor read every 2 seconds
+#define SEND_INTERVAL  1000  // Bluetooth transmit every 1 second
+#define FAST_BEEP      200   // Critical Heat beep speed (ms)
+#define SLOW_BEEP      800   // Warning Cold beep speed (ms)
+
+DHT dht(DHT_PIN, DHT_TYPE);
+SoftwareSerial bluetooth(BT_RX, BT_TX);
+
+// STATUS CODES
+// 0 = SAFE ZONE
+// 1 = CRITICAL HEAT
+// 2 = WARNING COLD
+// 3 = SENSOR ERROR
+int status = 0;
+
+const char* statusText[] = {
+  "SAFE ZONE",
+  "CRITICAL HEAT",
+  "WARNING COLD",
+  "SENSOR ERROR"
+};
+
+// PLANT PROFILES
+struct PlantProfile {
+  const char* name;
+  float maxTemp;
+  float minTemp;
+};
+
+PlantProfile profiles[] = {
+  {"Waling-waling", 35.0, 15.0},  // Profile A (index 0)
+  {"Durian",        32.0, 22.0},  // Profile B (index 1)
+  {"Mangosteen",    30.0, 20.0}   // Profile C (index 2)
+};
+
+// STATE VARIABLES
+int currentProfile = 0;
+float currentTemp = 0.0;
+float currentHumidity = 0.0;
+unsigned long lastReadTime = 0;
+unsigned long lastSendTime = 0;
+unsigned long lastBeepTime = 0;
+bool buzzerState = false;
+
+void setup() {
+  pinMode(BUZZER, OUTPUT);
+  pinMode(LED_ALERT, OUTPUT);
+  digitalWrite(BUZZER, LOW);
+  digitalWrite(LED_ALERT, LOW);
+
+  Serial.begin(9600);
+  bluetooth.begin(9600);
+  dht.begin();
+
+  // Startup message
+  Serial.println(F("================================"));
+  Serial.println(F("Greenhouse Monitor v1.0 - ONLINE"));
+  Serial.print(F("Active Profile: "));
+  Serial.println(profiles[currentProfile].name);
+  Serial.println(F("================================"));
+
+  // Startup tone (two ascending beeps)
+  tone(BUZZER, 1000, 200);
+  delay(300);
+  tone(BUZZER, 1500, 200);
+  delay(300);
+  noTone(BUZZER);
+}
+
+void loop() {
+  checkBluetooth();
+  readSensor();
+  evaluateConditions();
+  controlOutputs();
+  sendData();
+}
+
+// STEP 1: Check for incoming Bluetooth commands
+void checkBluetooth() {
+  if (bluetooth.available()) {
+    char command = bluetooth.read();
+    switch (command) {
+      case 'A': case 'a':
+        currentProfile = 0;
+        confirmSelection();
+        break;
+      case 'B': case 'b':
+        currentProfile = 1;
+        confirmSelection();
+        break;
+      case 'C': case 'c':
+        currentProfile = 2;
+        confirmSelection();
+        break;
+      default:
+        break;  // Ignore unknown commands
+    }
+  }
+}
+
+// Profile switch confirmation
+void confirmSelection() {
+  status = 0;  // Reset to SAFE ZONE
+  digitalWrite(LED_ALERT, LOW);
+
+  // Double beep confirmation
+  tone(BUZZER, 1200, 100);
+  delay(150);
+  tone(BUZZER, 1200, 100);
+  delay(150);
+  noTone(BUZZER);
+
+  // Serial debug output
+  Serial.print(F("Profile switched: "));
+  Serial.print(profiles[currentProfile].name);
+  Serial.print(F(" (Max:"));
+  Serial.print(profiles[currentProfile].maxTemp, 0);
+  Serial.print(F(" Min:"));
+  Serial.print(profiles[currentProfile].minTemp, 0);
+  Serial.println(F(")"));
+}
+
+// STEP 2: Read DHT11 sensor (non-blocking, every 2 seconds)
+void readSensor() {
+  unsigned long now = millis();
+  if (now - lastReadTime &lt; READ_INTERVAL) return;
+  lastReadTime = now;
+
+  float t = dht.readTemperature();
+  float h = dht.readHumidity();
+
+  // NaN Fail-Safe: sensor disconnected or malfunctioning
+  if (isnan(t) || isnan(h)) {
+    status = 3;  // SENSOR ERROR
+    Serial.println(F("SENSOR ERROR: NaN reading"));
+    return;
+  }
+
+  currentTemp = t;
+  currentHumidity = h;
+}
+
+// STEP 3: Compare temperature against active profile limits
+void evaluateConditions() {
+  if (status == 3) return;  // Skip if sensor error
+
+  PlantProfile &amp;p = profiles[currentProfile];
+
+  if (currentTemp &gt; p.maxTemp) {
+    status = 1;  // CRITICAL HEAT
+  } else if (currentTemp &lt; p.minTemp) {
+    status = 2;  // WARNING COLD
+  } else {
+    status = 0;  // SAFE ZONE
+  }
+}
+
+// STEP 4: Control buzzer and LED based on status
+void controlOutputs() {
+  unsigned long now = millis();
+
+  if (status == 1) {
+    // CRITICAL HEAT: LED ON, fast beeping
+    digitalWrite(LED_ALERT, HIGH);
+    if (now - lastBeepTime &gt;= FAST_BEEP) {
+      lastBeepTime = now;
+      buzzerState = !buzzerState;
+      if (buzzerState) tone(BUZZER, 2000, 100);
+    }
+  }
+  else if (status == 2) {
+    // WARNING COLD: LED OFF, slow beeping
+    digitalWrite(LED_ALERT, LOW);
+    if (now - lastBeepTime &gt;= SLOW_BEEP) {
+      lastBeepTime = now;
+      buzzerState = !buzzerState;
+      if (buzzerState) tone(BUZZER, 800, 300);
+    }
+  }
+  else if (status == 3) {
+    // SENSOR ERROR: LED ON, error tone
+    digitalWrite(LED_ALERT, HIGH);
+    if (now - lastBeepTime &gt;= 1000) {
+      lastBeepTime = now;
+      tone(BUZZER, 500, 500);
+    }
+  }
+  else {
+    // SAFE ZONE: everything off
+    digitalWrite(LED_ALERT, LOW);
+    noTone(BUZZER);
+    buzzerState = false;
+  }
+}
+
+// STEP 5: Send data via Bluetooth (every 1 second)
+void sendData() {
+  unsigned long now = millis();
+  if (now - lastSendTime &lt; SEND_INTERVAL) return;
+  lastSendTime = now;
+
+  PlantProfile &amp;p = profiles[currentProfile];
+
+  // Bluetooth output: TEMP,HUMID,STATUS,PLANT,MAX,MIN
+  bluetooth.print(currentTemp, 1);
+  bluetooth.print(",");
+  bluetooth.print(currentHumidity, 1);
+  bluetooth.print(",");
+  bluetooth.print(statusText[status]);
+  bluetooth.print(",");
+  bluetooth.print(p.name);
+  bluetooth.print(",");
+  bluetooth.print(p.maxTemp, 1);
+  bluetooth.print(",");
+  bluetooth.println(p.minTemp, 1);
+
+  // Serial Monitor debug output
+  Serial.print(F("T:"));
+  Serial.print(currentTemp, 1);
+  Serial.print(F("C H:"));
+  Serial.print(currentHumidity, 1);
+  Serial.print(F("% | "));
+  Serial.print(statusText[status]);
+  Serial.print(F(" | "));
+  Serial.println(p.name);
+}</code></pre>
+
+            <h3>Bluetooth Data Format (Arduino → App)</h3>
+            <p>Sent every 1 second as: <code>28.5,65.0,SAFE ZONE,Durian,32.0,22.0\n</code></p>
+            <table>
+                <thead>
+                    <tr><th>Field</th><th>Content</th><th>Example</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>1</td><td>Temperature (°C)</td><td>28.5</td></tr>
+                    <tr class="bg-gray-50"><td>2</td><td>Humidity (%)</td><td>65.0</td></tr>
+                    <tr><td>3</td><td>Status</td><td>SAFE ZONE</td></tr>
+                    <tr class="bg-gray-50"><td>4</td><td>Plant Name</td><td>Durian</td></tr>
+                    <tr><td>5</td><td>Max Temp Limit</td><td>32.0</td></tr>
+                    <tr class="bg-gray-50"><td>6</td><td>Min Temp Limit</td><td>22.0</td></tr>
+                </tbody>
+            </table>
+
+            <h3>App → Arduino Commands</h3>
+            <table>
+                <thead>
+                    <tr><th>Button</th><th>Sends</th><th>Action</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>Waling-waling</td><td>"A"</td><td>Set limits to 35°C / 15°C</td></tr>
+                    <tr class="bg-gray-50"><td>Durian</td><td>"B"</td><td>Set limits to 32°C / 22°C</td></tr>
+                    <tr><td>Mangosteen</td><td>"C"</td><td>Set limits to 30°C / 20°C</td></tr>
+                </tbody>
+            </table>
+
+            <h3>Flutter Companion App Setup & Code</h3>
+            
+            <p><strong>Create project:</strong></p>
+<pre><code class="language-bash">flutter create greenhouse_monitor</code></pre>
+
+            <p><strong>Add to <code>pubspec.yaml</code> dependencies:</strong></p>
+<pre><code class="language-yaml">dependencies:
+  flutter:
+    sdk: flutter
+  flutter_bluetooth_serial: ^0.4.0
+  permission_handler: ^11.0.0</code></pre>
+            <p>Run <code>flutter pub get</code>.</p>
+
+            <p><strong>Add permissions to <code>android/app/src/main/AndroidManifest.xml</code></strong> (inside <code>&lt;manifest&gt;</code>, before <code>&lt;application&gt;</code>):</p>
+<pre><code class="language-xml">&lt;uses-permission android:name="android.permission.BLUETOOTH"
+    android:maxSdkVersion="30" /&gt;
+&lt;uses-permission android:name="android.permission.BLUETOOTH_ADMIN"
+    android:maxSdkVersion="30" /&gt;
+&lt;uses-permission android:name="android.permission.BLUETOOTH_SCAN" /&gt;
+&lt;uses-permission android:name="android.permission.BLUETOOTH_CONNECT" /&gt;
+&lt;uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" /&gt;</code></pre>
+
+            <p>Set <code>minSdkVersion 21</code> in <code>android/app/build.gradle</code>.</p>
+
+            <p><strong>Replace <code>lib/main.dart</code> with the code below:</strong></p>
+<pre><code class="language-dart">import 'package:flutter/material.dart';
+import 'package:flutter_bluetooth_serial/flutter_bluetooth_serial.dart';
+import 'package:permission_handler/permission_handler.dart';
+import 'dart:convert';
+import 'dart:typed_data';
+
+void main() =&gt; runApp(const GreenhouseApp());
+
+class GreenhouseApp extends StatelessWidget {
+  const GreenhouseApp({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      title: 'Greenhouse Monitor',
+      debugShowCheckedModeBanner: false,
+      theme: ThemeData.dark(),
+      home: const MonitorScreen(),
+    );
+  }
+}
+
+class MonitorScreen extends StatefulWidget {
+  const MonitorScreen({super.key});
+
+  @override
+  State&lt;MonitorScreen&gt; createState() =&gt; _MonitorScreenState();
+}
+
+class _MonitorScreenState extends State&lt;MonitorScreen&gt; {
+  BluetoothConnection? _connection;
+  bool _isConnected = false;
+  bool _isConnecting = false;
+  String _deviceName = '';
+
+  String _temperature = '--';
+  String _humidity = '--';
+  String _status = 'SAFE ZONE';
+  String _plantName = '--';
+  String _maxTemp = '--';
+  String _minTemp = '--';
+
+  String _dataBuffer = '';
+
+  @override
+  void initState() {
+    super.initState();
+    _requestPermissions();
+  }
+
+  Future&lt;void&gt; _requestPermissions() async {
+    await [
+      Permission.bluetooth,
+      Permission.bluetoothConnect,
+      Permission.bluetoothScan,
+      Permission.location,
+    ].request();
+  }
+
+  Color get _backgroundColor {
+    switch (_status) {
+      case 'CRITICAL HEAT':
+        return const Color(0xFFB71C1C);
+      case 'WARNING COLD':
+        return const Color(0xFF0D47A1);
+      case 'SENSOR ERROR':
+        return const Color(0xFFE65100);
+      default:
+        return const Color(0xFF1B5E20);
+    }
+  }
+
+  Future&lt;void&gt; _connect() async {
+    List&lt;BluetoothDevice&gt; devices = [];
+    try {
+      devices = await FlutterBluetoothSerial.instance.getBondedDevices();
+    } catch (e) {
+      _showSnackbar('Failed to get paired devices');
+      return;
+    }
+
+    if (!mounted) return;
+
+    if (devices.isEmpty) {
+      _showSnackbar('No paired devices found. Pair HC-05 in phone settings first.');
+      return;
+    }
+
+    BluetoothDevice? selectedDevice = await showDialog&lt;BluetoothDevice&gt;(
+      context: context,
+      builder: (context) {
+        return AlertDialog(
+          title: const Text('Select Bluetooth Device'),
+          content: SizedBox(
+            width: double.maxFinite,
+            height: 300,
+            child: ListView.builder(
+              itemCount: devices.length,
+              itemBuilder: (context, index) {
+                return ListTile(
+                  leading: const Icon(Icons.bluetooth),
+                  title: Text(devices[index].name ?? 'Unknown'),
+                  subtitle: Text(devices[index].address),
+                  onTap: () =&gt; Navigator.pop(context, devices[index]),
+                );
+              },
+            ),
+          ),
+          actions: [
+            TextButton(
+              onPressed: () =&gt; Navigator.pop(context),
+              child: const Text('Cancel'),
+            ),
+          ],
+        );
+      },
+    );
+
+    if (selectedDevice == null) return;
+
+    setState(() {
+      _isConnecting = true;
+    });
+
+    try {
+      BluetoothConnection conn =
+          await BluetoothConnection.toAddress(selectedDevice.address);
+
+      setState(() {
+        _connection = conn;
+        _isConnected = true;
+        _isConnecting = false;
+        _deviceName = selectedDevice.name ?? 'Unknown';
+      });
+
+      _showSnackbar('Connected to $_deviceName');
+
+      conn.input?.listen(
+        (Uint8List data) {
+          String incoming = String.fromCharCodes(data);
+          _dataBuffer += incoming;
+
+          List&lt;String&gt; lines = _dataBuffer.split('\n');
+          _dataBuffer = lines.removeLast();
+
+          for (String line in lines) {
+            _processLine(line.trim());
+          }
+        },
+      )?.onDone(() {
+        if (mounted) {
+          setState(() {
+            _isConnected = false;
+            _isConnecting = false;
+          });
+          _showSnackbar('Connection lost');
+        }
+      });
+    } catch (e) {
+      setState(() {
+        _isConnecting = false;
+      });
+      _showSnackbar('Connection failed. Is HC-05 powered on?');
+    }
+  }
+
+  void _processLine(String line) {
+    if (line.isEmpty) return;
+    List&lt;String&gt; fields = line.split(',');
+    if (fields.length != 6) return;
+
+    setState(() {
+      _temperature = fields[0].trim();
+      _humidity = fields[1].trim();
+      _status = fields[2].trim();
+      _plantName = fields[3].trim();
+      _maxTemp = fields[4].trim();
+      _minTemp = fields[5].trim();
+    });
+  }
+
+  void _disconnect() {
+    _connection?.dispose();
+    _connection = null;
+    setState(() {
+      _isConnected = false;
+      _isConnecting = false;
+      _deviceName = '';
+      _temperature = '--';
+      _humidity = '--';
+      _status = 'SAFE ZONE';
+      _plantName = '--';
+      _maxTemp = '--';
+      _minTemp = '--';
+      _dataBuffer = '';
+    });
+    _showSnackbar('Disconnected');
+  }
+
+  void _sendCommand(String command) {
+    if (_connection != null && _isConnected) {
+      try {
+        _connection!.output.add(Uint8List.fromList(utf8.encode(command)));
+        _showSnackbar('Selected Profile $command');
+      } catch (e) {
+        _showSnackbar('Failed to send command');
+      }
+    } else {
+      _showSnackbar('Not connected to device');
+    }
+  }
+
+  void _showSnackbar(String message) {
+    if (!mounted) return;
+    ScaffoldMessenger.of(context).removeCurrentSnackBar();
+    ScaffoldMessenger.of(context).showSnackBar(
+      SnackBar(
+        content: Text(message),
+        duration: const Duration(seconds: 2),
+        behavior: SnackBarBehavior.floating,
+      ),
+    );
+  }
+
+  @override
+  void dispose() {
+    _connection?.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return AnimatedContainer(
+      duration: const Duration(milliseconds: 500),
+      color: _backgroundColor,
+      child: Scaffold(
+        backgroundColor: Colors.transparent,
+        appBar: AppBar(
+          title: const Text('🌿 Greenhouse Monitor'),
+          centerTitle: true,
+          backgroundColor: Colors.black26,
+          elevation: 0,
+        ),
+        body: SingleChildScrollView(
+          padding: const EdgeInsets.all(16),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              _buildConnectionCard(),
+              const SizedBox(height: 12),
+              Row(
+                children: [
+                  Expanded(
+                      child: _buildDataCard(
+                          '🌡 Temperature', '$_temperature°C')),
+                  const SizedBox(width: 12),
+                  Expanded(
+                      child:
+                          _buildDataCard('💧 Humidity', '$_humidity%')),
+                ],
+              ),
+              const SizedBox(height: 12),
+              _buildStatusCard(),
+              const SizedBox(height: 12),
+              _buildProfileSection(),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+
+  // UI Builder methods truncated for length. See full code in documentation part 1.
+  // _buildConnectionCard(), _buildDataCard(), _buildStatusCard(), _buildProfileSection()
+}</code></pre>
+            <p>Build and install on a physical Android device: <code>flutter run</code></p>
+
+            <h2>8. Pictures During the Project</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div class="image-placeholder !m-0">
+                    <svg class="w-10 h-10 mb-2 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+                    <span class="text-sm">Members assembling the circuit</span>
+                </div>
+                <div class="image-placeholder !m-0">
+                    <svg class="w-10 h-10 mb-2 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+                    <span class="text-sm">Testing with Serial Monitor</span>
+                </div>
+                <div class="image-placeholder !m-0">
+                    <svg class="w-10 h-10 mb-2 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"></path></svg>
+                    <span class="text-sm">Flutter App live data screenshot</span>
+                </div>
+                <div class="image-placeholder !m-0">
+                    <svg class="w-10 h-10 mb-2 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9"></path></svg>
+                    <span class="text-sm">Demo: Alarm Triggered</span>
+                </div>
+            </div>
+
+            <h2>9. Reflection & Learning</h2>
+            <p>We learned how to use the DHT11 sensor to read environmental data and transmit it wirelessly using the HC-05 Bluetooth module. This project showed us how IoT architecture works in practice: the sensor collects data at the perception layer, Bluetooth transmits it at the network layer, and the Flutter app presents it at the application layer.</p>
+            <p>A key learning was implementing the Plant Profile system, which demonstrated how a single device can adapt its behavior based on user input received wirelessly. We also learned the importance of non-blocking programming using <code>millis()</code> instead of <code>delay()</code>, which allows the system to handle sensor reading, Bluetooth communication, and buzzer patterns simultaneously without freezing.</p>
+            <p>Challenges faced included configuring the HC-05 Bluetooth module, parsing buffered serial data correctly in the Flutter app (splitting by newline first, then by comma, and validating the field count), and understanding the voltage divider requirement for the HC-05 RX pin. Through troubleshooting and testing, we resolved these issues. This experience improved our skills in embedded systems programming, mobile app development, IoT integration, and teamwork.</p>
+
+            <h2>10. Conclusion</h2>
+            <p>The Smart IoT Micro-Climate Greenhouse Monitor successfully detects temperature and humidity, compares readings against user-selected plant profiles, and triggers distinct audio-visual alerts for different threat conditions. With IoT integration via Bluetooth, the project transmits real-time data to a companion Flutter Android application, allowing users to monitor greenhouse conditions remotely and switch between crop profiles instantly. The system demonstrates a practical application of IoT in agriculture, where adaptable monitoring can help protect sensitive crops from environmental damage.</p>
+
+            <h2>11. References</h2>
+            <ul>
+                <li><strong>Arduino Documentation:</strong> <a href="https://www.arduino.cc/" target="_blank">https://www.arduino.cc/</a></li>
+                <li><strong>DHT11 Sensor Datasheet:</strong> <a href="https://www.mouser.com/datasheet/2/758/DHT11-Technical-Data-Sheet-Translated-Version-1143054.pdf" target="_blank">View Datasheet (PDF)</a></li>
+                <li><strong>HC-05 Bluetooth Module:</strong> <a href="https://components101.com/wireless/hc-05-bluetooth-module" target="_blank">https://components101.com/wireless/hc-05-bluetooth-module</a></li>
+                <li><strong>Flutter Framework:</strong> <a href="https://flutter.dev/" target="_blank">https://flutter.dev/</a></li>
+                <li><strong>flutter_bluetooth_serial Package:</strong> <a href="https://pub.dev/packages/flutter_bluetooth_serial" target="_blank">https://pub.dev/packages/flutter_bluetooth_serial</a></li>
+                <li><strong>permission_handler Package:</strong> <a href="https://pub.dev/packages/permission_handler" target="_blank">https://pub.dev/packages/permission_handler</a></li>
+                <li><strong>Adafruit DHT Library:</strong> <a href="https://github.com/adafruit/DHT-sensor-library" target="_blank">https://github.com/adafruit/DHT-sensor-library</a></li>
+            </ul>
+
+        </main>
+    </div>
+</body>
+</html>

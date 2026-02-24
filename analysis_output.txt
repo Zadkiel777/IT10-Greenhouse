@@ -1,0 +1,5 @@
+﻿Analyzing greenhouse_monitor...                                 
+
+warning - The receiver can't be 'null' because of short-circuiting, so the null-aware operator '?.' can't be used - lib\main.dart:169:8 - invalid_null_aware_operator
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\main.dart:332:59 - deprecated_member_use
+
