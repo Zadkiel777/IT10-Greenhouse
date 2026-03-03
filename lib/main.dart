@@ -51,6 +51,7 @@ class _MonitorScreenState extends State<MonitorScreen> {
   String _plantName = '--';
   String _maxTemp = '--';
   String _minTemp = '--';
+  bool _isMuted = false;
 
   String _dataBuffer = '';
 
@@ -187,8 +188,8 @@ class _MonitorScreenState extends State<MonitorScreen> {
   void _processLine(String line) {
     if (line.isEmpty) return;
     List<String> fields = line.split(',');
-    // Protocol: TEMP,HUMID,STATUS,PLANT,MAX,MIN
-    if (fields.length != 6) return;
+    // Protocol: TEMP,HUMID,STATUS,PLANT,MAX,MIN,MUTED
+    if (fields.length < 6) return;
 
     setState(() {
       _temperature = fields[0].trim();
@@ -197,6 +198,9 @@ class _MonitorScreenState extends State<MonitorScreen> {
       _plantName = fields[3].trim();
       _maxTemp = fields[4].trim();
       _minTemp = fields[5].trim();
+      if (fields.length >= 7) {
+        _isMuted = fields[6].trim() == '1';
+      }
     });
   }
 
@@ -222,7 +226,13 @@ class _MonitorScreenState extends State<MonitorScreen> {
     if (_connection != null && _isConnected) {
       try {
         _connection!.output.add(Uint8List.fromList(utf8.encode(command)));
-        _showSnackbar('Selected Profile $command');
+        if (command == 'X') {
+          _showSnackbar('Alarm Muted');
+        } else if (command == 'Y') {
+          _showSnackbar('Alarm Unmuted');
+        } else {
+          _showSnackbar('Selected Profile $command');
+        }
       } catch (e) {
         _showSnackbar('Failed to send command');
       }
@@ -382,6 +392,22 @@ class _MonitorScreenState extends State<MonitorScreen> {
             _buildInfoRow(Icons.local_florist, 'Active Plant', _plantName),
             const SizedBox(height: 4),
             _buildInfoRow(Icons.straighten, 'Safe Range', '$_minTemp°C - $_maxTemp°C'),
+            if (_status != 'SAFE ZONE') ...[
+              const Divider(height: 20, color: Colors.white24),
+              SizedBox(
+                width: double.infinity,
+                child: ElevatedButton.icon(
+                  onPressed: () => _sendCommand(_isMuted ? 'Y' : 'X'),
+                  icon: Icon(_isMuted ? Icons.volume_up : Icons.volume_off),
+                  label: Text(_isMuted ? 'UNMUTE ALARM' : 'MUTE ALARM'),
+                  style: ElevatedButton.styleFrom(
+                    backgroundColor: Colors.white12,
+                    foregroundColor: Colors.white,
+                    side: const BorderSide(color: Colors.white38),
+                  ),
+                ),
+              ),
+            ],
           ],
         ),
       ),

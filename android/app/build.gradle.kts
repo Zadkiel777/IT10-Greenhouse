@@ -19,7 +19,6 @@ android {
         jvmTarget = JavaVersion.VERSION_17.toString()
     }
 
-    android {
     defaultConfig {
         applicationId = "com.example.greenhouse_monitor"
         minSdk = flutter.minSdkVersion
@@ -27,7 +26,6 @@ android {
         versionCode = flutter.versionCode
         versionName = flutter.versionName
     }
-}
 
     buildTypes {
         release {
